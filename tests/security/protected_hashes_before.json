@@ -1,0 +1,172 @@
+{
+  "emissions.csv": {
+    "size": 32841,
+    "mtime": "2026-09-30T03:41:41.325661+00:00",
+    "sha256": "dc7e7ba5bb67596365466d0d738aa641aa6e908a69e2abb9a29683df5c323794"
+  },
+  "benchmark/call_log.jsonl": {
+    "size": 84723,
+    "mtime": "2026-10-10T07:07:17.825754+00:00",
+    "sha256": "c0659e8380f5f2885bcbe62c3b42756bf22c74874ae238e092847154329a8ef1"
+  },
+  "benchmark/.call_counts.json": {
+    "size": 37,
+    "mtime": "2026-10-10T07:07:17.824825+00:00",
+    "sha256": "e56b24ad2f19811b8a522e5a783f85a420c969e02e93f4b46f252d60cb132252"
+  },
+  "benchmark/budget.json": {
+    "size": 37,
+    "mtime": "2026-10-03T04:40:35.625360+00:00",
+    "sha256": "8154cef3c016204990682ade20247662a3b69aa0b13b3aae79de048b571912d8"
+  },
+  "benchmark/golden_f2b_before.json": {
+    "size": 48971,
+    "mtime": "2026-10-09T12:53:05.117443+00:00",
+    "sha256": "4338faef8b553d4a94b0d7921e9403f1396433585325d9c744dd074796a22dc2"
+  },
+  "tests/sandbox/golden_baseline.json": {
+    "size": 12095,
+    "mtime": "2026-10-08T16:01:25.647223+00:00",
+    "sha256": "4641b39f98166f76111de27b6ec3e73086fd00581dbc0351d5f06a0ff5128bdb"
+  },
+  "test1.py": {
+    "size": 975,
+    "mtime": "2026-09-30T03:41:43.830629+00:00",
+    "sha256": "78bb48f3f33c80bc2935058fbdb049d90d1a4c0359ca12de7c87eb09d6517011"
+  },
+  "test2.py": {
+    "size": 1642,
+    "mtime": "2026-09-30T03:41:43.697827+00:00",
+    "sha256": "70011e7fc47f963ece76a9c5068f429e57bea0d4da3ac484c74b8edf3dee29be"
+  },
+  "test3.py": {
+    "size": 2138,
+    "mtime": "2026-09-30T03:41:41.281946+00:00",
+    "sha256": "b5d2b986f36b429f96d9720d778d0189838dd603307a77509be2b6d2c885e50a"
+  },
+  "test4.py": {
+    "size": 2907,
+    "mtime": "2026-09-30T03:41:41.307981+00:00",
+    "sha256": "52cda1a257ff6334d5abd534ea050e33da7423452348b8ae3396ff0d5de34231"
+  },
+  "test5.py": {
+    "size": 446,
+    "mtime": "2026-09-30T07:14:22.510039+00:00",
+    "sha256": "fd730a73c4d05b359e9036fa586fd57a9cf770d7ba143ed1e69dc92ffad0ef56"
+  },
+  "test6.py": {
+    "size": 3898,
+    "mtime": "2026-09-30T03:41:41.295199+00:00",
+    "sha256": "359cea08ee3951356292a1d872ebcd341781d690338164a705a3cd5d9b05ca0a"
+  },
+  "test7.py": {
+    "size": 5810,
+    "mtime": "2026-09-30T03:41:43.711825+00:00",
+    "sha256": "c40ccf60144a643c8f2635dd02ecd4593dcbf0cf0f9b1f671ad07e21c5a36549"
+  },
+  "test8.py": {
+    "size": 7768,
+    "mtime": "2026-09-30T03:41:43.778124+00:00",
+    "sha256": "ef01372fa9798e2b57224fa9f251e4ee23c49db3efe2b18de2d7ee1936bd8b8e"
+  },
+  "test_case_large.py": {
+    "size": 5026,
+    "mtime": "2026-09-30T03:41:43.806082+00:00",
+    "sha256": "70c28c67439381ba3830e0204636e04c10f3a44a9450d85ab28efa7929e281a6"
+  },
+  "test_case_new.py": {
+    "size": 7135,
+    "mtime": "2026-09-30T03:41:41.267997+00:00",
+    "sha256": "1a5aac637ef73e7cd3da15fcddf6e4233b9faa1e1764fce6e6dbe7691cdb4bd7"
+  },
+  "test_security.py": {
+    "size": 1195,
+    "mtime": "2026-09-30T03:41:43.871931+00:00",
+    "sha256": "410ea13768f109e9e4ccdddf2a3dea3c97427aa57940aa9f3af3377f1f4a08cd"
+  },
+  "test3_fixed.py": {
+    "size": 2196,
+    "mtime": "2026-09-30T03:41:41.251988+00:00",
+    "sha256": "82e3c985e4c87a27e3a23f2ffa5976d4ea49a1d45f59b445c94f71468aea2a68"
+  },
+  "test_case_large_fixed.py": {
+    "size": 5321,
+    "mtime": "2026-09-30T03:41:43.792205+00:00",
+    "sha256": "c0c9dc098b6dfbc3d732bdcb20762746a71cd166e916a2e9829810b8b851d3d1"
+  },
+  "sandbox_runner.py": {
+    "size": 18664,
+    "mtime": "2026-10-08T16:06:01.957712+00:00",
+    "sha256": "0657d3e965cf0a1d47ef38f1846f6a8ae8bb4ca9f5ba2bcf31fdb66e6ab493e4"
+  },
+  "sandbox_child.py": {
+    "size": 10684,
+    "mtime": "2026-10-08T16:08:04.888194+00:00",
+    "sha256": "fb30ec6c2454ee66dc4945547be1283b263a15c35e525d61872b4aa1b0a371ff"
+  },
+  "tests_contract.py": {
+    "size": 9972,
+    "mtime": "2026-10-04T05:26:07.963643+00:00",
+    "sha256": "87f92945fa8d219a00fb82173c06e6c344c8f998ec3fa86f2612b43b26cec8ce"
+  },
+  "tests_llm.py": {
+    "size": 22351,
+    "mtime": "2026-10-07T03:38:55.140834+00:00",
+    "sha256": "91e5cad7c224d21c9ab2429119ef419d526a0566fa79f4a35f16509228066d55"
+  },
+  "tests_offline.py": {
+    "size": 8301,
+    "mtime": "2026-10-06T12:09:41.754683+00:00",
+    "sha256": "945c6a6e460326f2ee29a2f64589e8a99b6e5c4baa7a4129745363b07b92cfdf"
+  },
+  "tests_rules.py": {
+    "size": 6061,
+    "mtime": "2026-10-06T12:09:51.058463+00:00",
+    "sha256": "8380ff371e464b461464c3cb2c8e35f5c441e25b0d86efc32f0325fd35c44fb5"
+  },
+  "tests_autofix.py": {
+    "size": 9304,
+    "mtime": "2026-10-06T12:10:02.122002+00:00",
+    "sha256": "eb4d48480dc91b1fc787beaef5bfc0f856020be68a0f5412e5c06129a1f73d70"
+  },
+  "tests_autofix_more.py": {
+    "size": 18372,
+    "mtime": "2026-10-07T08:15:10.911302+00:00",
+    "sha256": "c9f7c714ad05aac294b924bce345031de3a1c1a3e9d8bde2b5210b7f18d98e09"
+  },
+  "tests_position.py": {
+    "size": 8014,
+    "mtime": "2026-10-07T08:03:51.210599+00:00",
+    "sha256": "fdd2bd89e233b9f9f3d3301c60147bf587f86692140965d873f0ae78231e96b2"
+  },
+  "tests_ai_fallback.py": {
+    "size": 14619,
+    "mtime": "2026-10-08T03:51:48.105630+00:00",
+    "sha256": "622aa3ec0c59f16ae2168acb25b9291752e60429b560746a7fb1c2cf59435fdc"
+  },
+  "tests_pagefix.py": {
+    "size": 9319,
+    "mtime": "2026-10-07T12:04:17.330469+00:00",
+    "sha256": "8dd943fa02a07a89c3df43088b13b930111a231b33e09ef5b019d2848d24371a"
+  },
+  "tests_server.py": {
+    "size": 8502,
+    "mtime": "2026-10-07T04:16:24.436886+00:00",
+    "sha256": "cfa4bc6cef24d7c704d6106e4f2459625eb93eb1df1a31b1d2d620ad95cc0f02"
+  },
+  "tests_ui.py": {
+    "size": 12704,
+    "mtime": "2026-10-06T12:11:13.431092+00:00",
+    "sha256": "a608f1055916083ec4a9ae1ed0603532872a0de4144e6735f19c2fcdfe9c3b64"
+  },
+  "tests_sandbox.py": {
+    "size": 18771,
+    "mtime": "2026-10-08T16:42:50.792856+00:00",
+    "sha256": "abcde85a8087e1a3e355523032e9227b9fac0fbd186d40da79d5a09aeb2081f9"
+  },
+  "tests_multierror.py": {
+    "size": 14453,
+    "mtime": "2026-10-09T13:06:29.668715+00:00",
+    "sha256": "e68d3915ad6f268e7404673ca6d09f4ec75c4a9a05a0c29cb19389eb6e6b0e92"
+  }
+}

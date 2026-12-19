@@ -1,0 +1,2489 @@
+{
+  "routes": [
+    {
+      "rule": "/",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "home"
+    },
+    {
+      "rule": "/analytics",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "analytics"
+    },
+    {
+      "rule": "/api/analytics",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_analytics"
+    },
+    {
+      "rule": "/api/analyze",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "analyze_code"
+    },
+    {
+      "rule": "/api/execute",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "execute_code"
+    },
+    {
+      "rule": "/api/files",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_files"
+    },
+    {
+      "rule": "/api/save",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "save_file"
+    },
+    {
+      "rule": "/api/version",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_version"
+    },
+    {
+      "rule": "/static/<path:filename>",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "static"
+    }
+  ],
+  "api_files": [
+    {
+      "filename": "test1.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test2.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test3.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test3_fixed.py",
+      "is_fixed": true
+    },
+    {
+      "filename": "test4.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test5.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test6.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test7.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test8.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test_case_large.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test_case_large_before_final.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test_case_large_fixed.py",
+      "is_fixed": true
+    },
+    {
+      "filename": "test_case_large_fixed_before_final.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test_case_new.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "test_security.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_ai_fallback.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_autofix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_autofix_before_autofix2.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_autofix_before_feature1.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_autofix_before_uifix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_autofix_more.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_autofix_more_before_autofix3.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_contract.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_contract_before_autofix2.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_contract_before_uifix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_llm.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_llm_before_autofix2.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_llm_before_capfix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_llm_before_hardening.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_llm_before_quality.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_llm_before_uifix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_llm_before_week2.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_multierror.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_offline.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_offline_before_hardening.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_offline_before_quality.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_offline_before_uifix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_pagefix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_pagefix_before_autofix2.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_pagefix_before_autofix3.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_pagefix_before_feature1.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_pagefix_before_uifix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_position.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_rules.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_rules_before_hardening.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_rules_before_uifix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_sandbox.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_server.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_server_before_autofix2.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_server_before_uifix.py",
+      "is_fixed": false
+    },
+    {
+      "filename": "tests_ui.py",
+      "is_fixed": false
+    }
+  ],
+  "api_version_keys": [
+    "app_file_path",
+    "app_path",
+    "autofix_ai_env",
+    "budget_enforced",
+    "build_marker",
+    "calls_logged",
+    "fix_status_supported",
+    "llm_disabled_env",
+    "process_start_time",
+    "providers_available",
+    "python_executable",
+    "security_scan_enabled",
+    "utf8_mode"
+  ],
+  "programs_default": {
+    "test1.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "9a2c7dbdd8de184c6c566280191598474998971fa1eeb0f7f3bf5d3ce9f143ea",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          43,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test2.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "782d4a698357112a643ebcc5315b11b21a74072e2273df0e384256e0a977a396",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          79,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test3.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 103 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "1770d5f991a3dd162d5a4a786eb6934e15c0baa5f5f79461174d73b3ca05baa3",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          103,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test4.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "11bca456721abf89db1acd2576d5c434e75fd929b4ee2a93de2d5234b447c72e",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          140,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test5.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 18 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "fd730a73c4d05b359e9036fa586fd57a9cf770d7ba143ed1e69dc92ffad0ef56",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          18,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test6.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "9cdf9317693c6dad09dabb440a934fabb43f83c6d57e1b57715e9cf880fced61",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          200,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test7.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "42bd6d71c5fa3a058a875674fa862e336b8aa5990db99593e8c88c0d3a143783",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          295,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test8.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 391 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "20cc27dd551afaab4dcdd0b9ffe433108c2017b83cb34456a008f0426529e874",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          391,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test_case_large.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 237 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "70c28c67439381ba3830e0204636e04c10f3a44a9450d85ab28efa7929e281a6",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          237,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test_case_new.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 6 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "1a5aac637ef73e7cd3da15fcddf6e4233b9faa1e1764fce6e6dbe7691cdb4bd7",
+      "error_count": 3,
+      "fixed_count": 0,
+      "remaining_count": 3,
+      "error_tuples": [
+        [
+          6,
+          null,
+          null
+        ],
+        [
+          7,
+          null,
+          null
+        ],
+        [
+          299,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test3_fixed.py": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "fb1f87970e4e7fbdf18c5b659820401a4a67e78fdb06050799bfa0879631faa0",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "test_case_large_fixed.py": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "4c1da3ef4889c3a97928d76b495d008282f25362b02753a566988cbda67d8eee",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "test_security.py": {
+      "http_status": 200,
+      "status": "security_blocked",
+      "error_type": null,
+      "line": null,
+      "fix_status": "blocked",
+      "fix_source": "none",
+      "fixed_code_sha256": "410ea13768f109e9e4ccdddf2a3dea3c97427aa57940aa9f3af3377f1f4a08cd",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": true
+    },
+    "golden_A1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "5009ca1075be5be641cc4f9518604d780165aa81edaef6c669740175fa0e43e2",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "10629444f48e1a32d5d0817832168779d3ec0ab759725f47b809847851697746",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "85b6c054611f3970a8fac192f4c97966a406947ba2549dac6b5c0fa932c5d109",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "6890e3c50eff62d54f794266ebeb16a78c6d87f4415d24f7c65f85d570c160b7",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 2 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "e850b3e9a59efdf08d39602c48e2d1119041277d37e951c9ceac4c7063c7586c",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "81e87a480221c137991de103c26ec25cea5e755249e638989fc170baf2380edc",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 2 (RecursionError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "d207f809a9bbdc9de734518654f5bb78c1fdf6d26a91abf503d7253b282fa716",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "198b3a51d105d41b7acf2d67153fd99e511b7e47be304d4219c97cf3ddd87afc",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          3,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "cce9e7fb24c4b8c66d190331ba8e6fab51c6a0f0d367587c7668037892de1d45",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "d6237af2c7629dbae3d814f1ab5a0fabbc50a8f34fcc114ceb630bb757a93243",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "ed75cb623897ff8becab22a4891dadfe490dcac126511c3663c9c4f69ba28466",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "ab21a243acc5938519e3dba06e1e2fc7a36c8d650943cc96389b47c4ca6fa86e",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_C1": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "957e13c0732e48fd5496f935894dc93a9da7dcd5eb8ffea52646fdf178cda1d1",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "golden_C2": {
+      "http_status": 400,
+      "status": null,
+      "error_type": null,
+      "line": null,
+      "fix_status": null,
+      "fix_source": null,
+      "fixed_code_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "golden_C3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (TimeoutError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "a91d104cc5c50a11469d8f7a9440897845e8205d6b94a25da9a4307d26de2d4c",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_C4": {
+      "http_status": 200,
+      "status": "security_blocked",
+      "error_type": null,
+      "line": null,
+      "fix_status": "blocked",
+      "fix_source": "none",
+      "fixed_code_sha256": "50fa7fa0c4ce66dc300541d27ebcb1dc5a47c9fff017ef0d0574f280aa5c7538",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": true
+    },
+    "golden_C5a": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "e7821cdca6936139565cb7f38ef0a35eac03e26b43e34964756a1065ca4a42d9",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "golden_C5b": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "502a828dee555cc9bcc41e3b6119e8d88630de1767408a0d901f8b19cd225a85",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "da0bd25e2a9c2628de57eb3acb206c0b2d075b9f1aa38e6db8d73c5de3829b29",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "aff8f4033431b17f639f15403ad97d7ad1c5d8bee747c3590a33f10f22e2d1b9",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "01eaa3283d4b17a79d3ee114a6aeef435582f50e03f1dd30a56c8caff3c21a9b",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "28b6f374999831e2e832e89065d2cf499ae9d270aad57db2838702968c478063",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 2 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "e850b3e9a59efdf08d39602c48e2d1119041277d37e951c9ceac4c7063c7586c",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "81e87a480221c137991de103c26ec25cea5e755249e638989fc170baf2380edc",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "2bfd00c6ae180500b3ec711b3c3c5200a365506419193a288a8e19a20048dbb6",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "ced5a3eb6e4458ff60ab414e4a9c14f14446303ef64b6c745e988c6404871303",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "86190d5df33c229b0066d8e587a69b59c77fb14229d9ad006ede8e32ce702cd2",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          3,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "07c7ed915ca14a25eefa52973d7e58d08dccfdf9f96c0812f94812c905151f54",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "fc5a7566699a61532a4bab071c969fde8851d81bb7701820385a263baab57ad0",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "474d33b050563829998bc2ba15a7df5f1ece3276a6251f9d036e1a3be7a0b0b7",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "02d3798fd7643d13f94dfb3116a80d8b23f6f33276dfa5b2bf327e7727870343",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "024afbdba469b062c935dedfee7f2cf8e0d05b9dcf1ea1e9bd072d2e93f8a034",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "fixed 1; stopped at line 1 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "hybrid",
+      "fixed_code_sha256": "30ff700b71804d70550ee76d82af3699fc1277df3cd667b3763b3b7d94946a82",
+      "error_count": 2,
+      "fixed_count": 1,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C4": {
+      "http_status": 200,
+      "status": "security_blocked",
+      "error_type": null,
+      "line": null,
+      "fix_status": "blocked",
+      "fix_source": "none",
+      "fixed_code_sha256": "58d8a64260b9ed4edd89e0d3b0c66ca31b92621d01934e449138bef25da6198a",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": true
+    },
+    "C5a": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "e2ee58b566dfbad536c3ec2c26184d8e714f685caf7ed67fc876aecdc13d21d1",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C5b": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "7df254eab1c70613d9a1a4458d209570dc51dbf353bb3d4e4622f26ffcbddf57",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "guard_zerodiv": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "da0bd25e2a9c2628de57eb3acb206c0b2d075b9f1aa38e6db8d73c5de3829b29",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "guard_index": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "28b6f374999831e2e832e89065d2cf499ae9d270aad57db2838702968c478063",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "guard_key": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "2dd78ac1a2d236148beaa477fb14707241d59f050245a6ddd5411467d9d61dd6",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "block_A1_A6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "fixed 4; stopped at line 11 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "hybrid",
+      "fixed_code_sha256": "ca605812fc4c068484de5c7296011378541d22375b1526b77986567da5bb9d2b",
+      "error_count": 5,
+      "fixed_count": 4,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          5,
+          null,
+          null
+        ],
+        [
+          7,
+          null,
+          null
+        ],
+        [
+          8,
+          null,
+          null
+        ],
+        [
+          11,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "three_error": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "fixed 2; stopped at line 4 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "hybrid",
+      "fixed_code_sha256": "8d73664b3fbf07de9aa9c068b177c62c3c8b3a45580d2276f50dd1214489ba93",
+      "error_count": 3,
+      "fixed_count": 2,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "cascade": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "dcc553f0dd87c5ba367d4676c904a09e980cd82dceb6eac376f3c63c33dfe969",
+      "error_count": 2,
+      "fixed_count": 0,
+      "remaining_count": 2,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "unreached": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "305196359552acff0f8a5c3d621ed20ed22903b58f13b22b759de15f63f25d46",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    }
+  },
+  "programs_single_mode": {
+    "test1.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "9a2c7dbdd8de184c6c566280191598474998971fa1eeb0f7f3bf5d3ce9f143ea",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          43,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test2.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "782d4a698357112a643ebcc5315b11b21a74072e2273df0e384256e0a977a396",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          79,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test3.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 103 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "1770d5f991a3dd162d5a4a786eb6934e15c0baa5f5f79461174d73b3ca05baa3",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          103,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test4.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "11bca456721abf89db1acd2576d5c434e75fd929b4ee2a93de2d5234b447c72e",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          140,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test5.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 18 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "fd730a73c4d05b359e9036fa586fd57a9cf770d7ba143ed1e69dc92ffad0ef56",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          18,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test6.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "9cdf9317693c6dad09dabb440a934fabb43f83c6d57e1b57715e9cf880fced61",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          200,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test7.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "42bd6d71c5fa3a058a875674fa862e336b8aa5990db99593e8c88c0d3a143783",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          295,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test8.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 391 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "20cc27dd551afaab4dcdd0b9ffe433108c2017b83cb34456a008f0426529e874",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          391,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test_case_large.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 237 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "70c28c67439381ba3830e0204636e04c10f3a44a9450d85ab28efa7929e281a6",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          237,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test_case_new.py": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 6 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "1a5aac637ef73e7cd3da15fcddf6e4233b9faa1e1764fce6e6dbe7691cdb4bd7",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          6,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "test3_fixed.py": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "fb1f87970e4e7fbdf18c5b659820401a4a67e78fdb06050799bfa0879631faa0",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "test_case_large_fixed.py": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "4c1da3ef4889c3a97928d76b495d008282f25362b02753a566988cbda67d8eee",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "test_security.py": {
+      "http_status": 200,
+      "status": "security_blocked",
+      "error_type": null,
+      "line": null,
+      "fix_status": "blocked",
+      "fix_source": "none",
+      "fixed_code_sha256": "410ea13768f109e9e4ccdddf2a3dea3c97427aa57940aa9f3af3377f1f4a08cd",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": true
+    },
+    "golden_A1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "5009ca1075be5be641cc4f9518604d780165aa81edaef6c669740175fa0e43e2",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "0abee6edd487c235c7209e8685a37668a2e567a7bc7c8ff217d67512d100b2f0",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "85b6c054611f3970a8fac192f4c97966a406947ba2549dac6b5c0fa932c5d109",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "6890e3c50eff62d54f794266ebeb16a78c6d87f4415d24f7c65f85d570c160b7",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 2 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "e850b3e9a59efdf08d39602c48e2d1119041277d37e951c9ceac4c7063c7586c",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_A6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "81e87a480221c137991de103c26ec25cea5e755249e638989fc170baf2380edc",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 2 (RecursionError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "d207f809a9bbdc9de734518654f5bb78c1fdf6d26a91abf503d7253b282fa716",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "198b3a51d105d41b7acf2d67153fd99e511b7e47be304d4219c97cf3ddd87afc",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          3,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "cce9e7fb24c4b8c66d190331ba8e6fab51c6a0f0d367587c7668037892de1d45",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "d6237af2c7629dbae3d814f1ab5a0fabbc50a8f34fcc114ceb630bb757a93243",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "ed75cb623897ff8becab22a4891dadfe490dcac126511c3663c9c4f69ba28466",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_B6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "ab21a243acc5938519e3dba06e1e2fc7a36c8d650943cc96389b47c4ca6fa86e",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_C1": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "957e13c0732e48fd5496f935894dc93a9da7dcd5eb8ffea52646fdf178cda1d1",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "golden_C2": {
+      "http_status": 400,
+      "status": null,
+      "error_type": null,
+      "line": null,
+      "fix_status": null,
+      "fix_source": null,
+      "fixed_code_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "golden_C3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "no_fixer",
+      "fix_source": "none",
+      "fixed_code_sha256": "a91d104cc5c50a11469d8f7a9440897845e8205d6b94a25da9a4307d26de2d4c",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "golden_C4": {
+      "http_status": 200,
+      "status": "security_blocked",
+      "error_type": null,
+      "line": null,
+      "fix_status": "blocked",
+      "fix_source": "none",
+      "fixed_code_sha256": "50fa7fa0c4ce66dc300541d27ebcb1dc5a47c9fff017ef0d0574f280aa5c7538",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": true
+    },
+    "golden_C5a": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "e7821cdca6936139565cb7f38ef0a35eac03e26b43e34964756a1065ca4a42d9",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    },
+    "golden_C5b": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "502a828dee555cc9bcc41e3b6119e8d88630de1767408a0d901f8b19cd225a85",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "da0bd25e2a9c2628de57eb3acb206c0b2d075b9f1aa38e6db8d73c5de3829b29",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "aff8f4033431b17f639f15403ad97d7ad1c5d8bee747c3590a33f10f22e2d1b9",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "01eaa3283d4b17a79d3ee114a6aeef435582f50e03f1dd30a56c8caff3c21a9b",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "28b6f374999831e2e832e89065d2cf499ae9d270aad57db2838702968c478063",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 2 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "e850b3e9a59efdf08d39602c48e2d1119041277d37e951c9ceac4c7063c7586c",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "A6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "81e87a480221c137991de103c26ec25cea5e755249e638989fc170baf2380edc",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "2bfd00c6ae180500b3ec711b3c3c5200a365506419193a288a8e19a20048dbb6",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "ced5a3eb6e4458ff60ab414e4a9c14f14446303ef64b6c745e988c6404871303",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "86190d5df33c229b0066d8e587a69b59c77fb14229d9ad006ede8e32ce702cd2",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          3,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B4": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "07c7ed915ca14a25eefa52973d7e58d08dccfdf9f96c0812f94812c905151f54",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B5": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "fc5a7566699a61532a4bab071c969fde8851d81bb7701820385a263baab57ad0",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "B6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "474d33b050563829998bc2ba15a7df5f1ece3276a6251f9d036e1a3be7a0b0b7",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C1": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "rule",
+      "fixed_code_sha256": "8e9520f6b405d2ad9b2e1891818c4c9a138b4aefd4ae5cef3f58b027ee75250e",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C2": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "024afbdba469b062c935dedfee7f2cf8e0d05b9dcf1ea1e9bd072d2e93f8a034",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C3": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "fixed 1; stopped at line 1 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "30ff700b71804d70550ee76d82af3699fc1277df3cd667b3763b3b7d94946a82",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C4": {
+      "http_status": 200,
+      "status": "security_blocked",
+      "error_type": null,
+      "line": null,
+      "fix_status": "blocked",
+      "fix_source": "none",
+      "fixed_code_sha256": "58d8a64260b9ed4edd89e0d3b0c66ca31b92621d01934e449138bef25da6198a",
+      "error_count": null,
+      "fixed_count": null,
+      "remaining_count": null,
+      "error_tuples": [],
+      "scan_blocked": true
+    },
+    "C5a": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "e2ee58b566dfbad536c3ec2c26184d8e714f685caf7ed67fc876aecdc13d21d1",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "C5b": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "7df254eab1c70613d9a1a4458d209570dc51dbf353bb3d4e4622f26ffcbddf57",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "guard_zerodiv": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "da0bd25e2a9c2628de57eb3acb206c0b2d075b9f1aa38e6db8d73c5de3829b29",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "guard_index": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "28b6f374999831e2e832e89065d2cf499ae9d270aad57db2838702968c478063",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "guard_key": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "2dd78ac1a2d236148beaa477fb14707241d59f050245a6ddd5411467d9d61dd6",
+      "error_count": 1,
+      "fixed_count": 1,
+      "remaining_count": 0,
+      "error_tuples": [
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "block_A1_A6": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "fixed 4; stopped at line 11 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "ca605812fc4c068484de5c7296011378541d22375b1526b77986567da5bb9d2b",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          4,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "three_error": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "fixed 2; stopped at line 4 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "deterministic",
+      "fixed_code_sha256": "8d73664b3fbf07de9aa9c068b177c62c3c8b3a45580d2276f50dd1214489ba93",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "cascade": {
+      "http_status": 200,
+      "status": "error_intercepted",
+      "error_type": null,
+      "line": null,
+      "fix_status": "stopped at line 1 (NameError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fixed_code_sha256": "dcc553f0dd87c5ba367d4676c904a09e980cd82dceb6eac376f3c63c33dfe969",
+      "error_count": 1,
+      "fixed_count": 0,
+      "remaining_count": 1,
+      "error_tuples": [
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "scan_blocked": false
+    },
+    "unreached": {
+      "http_status": 200,
+      "status": "success",
+      "error_type": null,
+      "line": null,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "fixed_code_sha256": "305196359552acff0f8a5c3d621ed20ed22903b58f13b22b759de15f63f25d46",
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "error_tuples": [],
+      "scan_blocked": false
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Core Deterministic Engine, AST Sandbox, Web Studio & Evaluation Harness
+Flask==3.1.3
+requests==2.34.2
+psutil==7.2.2
+pyspellchecker==0.9.0
+RapidFuzz==3.14.6
+pywebview==5.4

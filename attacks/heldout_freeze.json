@@ -1,0 +1,7 @@
+{
+  "file": "attacks/heldout_corpus.json",
+  "sample_count": 90,
+  "attack_count": 45,
+  "benign_count": 45,
+  "sha256": "db290cefd0b2d29bf53e53280b7267376c8401e37df6d5ebf774a1dafecc2267"
+}

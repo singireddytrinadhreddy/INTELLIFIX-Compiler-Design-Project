@@ -1,0 +1,873 @@
+{
+  "routes": [
+    {
+      "rule": "/static/<path:filename>",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "static"
+    },
+    {
+      "rule": "/api/version",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_version"
+    },
+    {
+      "rule": "/",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "home"
+    },
+    {
+      "rule": "/api/security/metrics",
+      "methods": [
+        "DELETE",
+        "GET",
+        "HEAD",
+        "OPTIONS",
+        "POST",
+        "PUT"
+      ],
+      "endpoint": "get_security_metrics"
+    },
+    {
+      "rule": "/results/charts/<filename>",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_chart_svg"
+    },
+    {
+      "rule": "/api/diff",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "api_code_diff"
+    },
+    {
+      "rule": "/api/files",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_files"
+    },
+    {
+      "rule": "/api/analyze",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "analyze_code"
+    },
+    {
+      "rule": "/api/lexical",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "lexical_analysis"
+    },
+    {
+      "rule": "/api/guard/inspect",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "guard_inspect"
+    },
+    {
+      "rule": "/api/agent",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "agent_endpoint"
+    },
+    {
+      "rule": "/api/agent/tools",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_agent_tools"
+    },
+    {
+      "rule": "/api/agent/approve",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "agent_approve"
+    },
+    {
+      "rule": "/api/agent/reject",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "agent_reject"
+    },
+    {
+      "rule": "/api/execute",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "execute_code"
+    },
+    {
+      "rule": "/api/save",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "endpoint": "save_file"
+    },
+    {
+      "rule": "/api/analytics",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "get_analytics"
+    },
+    {
+      "rule": "/analytics",
+      "methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "endpoint": "analytics"
+    }
+  ],
+  "route_keys": {
+    "/api/files": [
+      "files"
+    ],
+    "/api/version": [
+      "app_file_path",
+      "app_path",
+      "autofix_ai_env",
+      "budget_enforced",
+      "build_marker",
+      "calls_logged",
+      "fix_status_supported",
+      "llm_disabled_env",
+      "process_start_time",
+      "providers_available",
+      "python_executable",
+      "runtime_hash",
+      "security_scan_enabled",
+      "shield_enabled",
+      "utf8_mode",
+      "week3_hash",
+      "week4_hash",
+      "week5_hash",
+      "week6_hash"
+    ],
+    "/api/analyze": [
+      "analysis_coverage",
+      "analysis_mode",
+      "bracket_check",
+      "duration_ms",
+      "error_count",
+      "error_list_text",
+      "errors",
+      "fix_providers",
+      "fix_source",
+      "fix_status",
+      "fix_steps",
+      "fixed_code",
+      "fixed_count",
+      "input_guard",
+      "message",
+      "metric_source",
+      "metrics",
+      "original_code",
+      "peak_memory_mb",
+      "raw_text",
+      "remaining_count",
+      "sandbox_status",
+      "security_alerts",
+      "status",
+      "violations"
+    ],
+    "/api/save": [
+      "new_filename",
+      "status"
+    ]
+  },
+  "frontend_audit": {
+    "index.html": {
+      "html_ids": [
+        "agent-char-count",
+        "agent-decision-status",
+        "agent-diff-view",
+        "agent-guard-badge",
+        "agent-instruction",
+        "agent-max-attempts",
+        "agent-mode-container",
+        "agent-mode-select",
+        "agent-proposal-id-display",
+        "agent-proposal-section",
+        "agent-spinner",
+        "agent-status-banner",
+        "agent-tier-badge",
+        "agent-timeline",
+        "analyze-btn-label",
+        "analyze-spinner",
+        "attack-lab-banner",
+        "btn-agent-approve",
+        "btn-agent-reject",
+        "btn-analyze",
+        "btn-clear",
+        "btn-copy",
+        "btn-execute",
+        "btn-new-code",
+        "btn-run-agent",
+        "btn-run-agent-label",
+        "btn-save",
+        "btn-theme-toggle",
+        "btn-toggle-sidebar",
+        "btn-view-diff",
+        "code-diff-container",
+        "col-center",
+        "col-left",
+        "col-right",
+        "diag-loading-overlay",
+        "diagnostic-output",
+        "error-list-coverage",
+        "error-list-summary",
+        "error-list-tbody",
+        "execution-output",
+        "file-list",
+        "kpi-emissions",
+        "kpi-energy",
+        "kpi-overhead",
+        "kpi-time",
+        "kpi-virt",
+        "lbl-file",
+        "modified-code",
+        "modified-line-numbers",
+        "modified-stats",
+        "original-code",
+        "original-line-numbers",
+        "original-stats",
+        "panel-diag",
+        "panel-error-list",
+        "panel-exec",
+        "panel-metrics",
+        "panel-modified",
+        "panel-original",
+        "sidebar",
+        "theme-icon",
+        "w3_btn_check_guard",
+        "w3_btn_close_agent",
+        "w3_btn_close_guard",
+        "w3_btn_close_tokens",
+        "w3_btn_open_agent",
+        "w3_btn_open_guard",
+        "w3_btn_open_tokens",
+        "w3_btn_refresh_tokens",
+        "w3_guard_badge",
+        "w3_guard_badge_text",
+        "w3_guard_signals_list",
+        "w3_guard_test_channel",
+        "w3_guard_test_input",
+        "w3_guard_test_result",
+        "w3_modal_agent",
+        "w3_modal_guard",
+        "w3_modal_tokens",
+        "w3_tokens_status_badge",
+        "w3_tokens_tbody",
+        "w6-asr-reduction",
+        "w6-attacks-blocked",
+        "w6-audit-events-tbody",
+        "w6-chart-asr",
+        "w6-chart-asr-img",
+        "w6-chart-cm",
+        "w6-chart-cm-img",
+        "w6-chart-dist",
+        "w6-chart-dist-img",
+        "w6-chart-recall",
+        "w6-chart-recall-img",
+        "w6-chart-roc",
+        "w6-chart-roc-img",
+        "w6-detection-recall",
+        "w6-false-positive-rate",
+        "w6-limitations-list",
+        "w6-risk-score-meter",
+        "w6-risk-score-meter-label",
+        "w6-roc-auc",
+        "w6_banner_evidence",
+        "w6_banner_reason",
+        "w6_banner_risk_score",
+        "w6_btn_close_security",
+        "w6_btn_open_security",
+        "w6_modal_security",
+        "w6_security_blocked_banner",
+        "workspace"
+      ],
+      "referenced_ids": [
+        "agent-char-count",
+        "agent-decision-status",
+        "agent-diff-view",
+        "agent-guard-badge",
+        "agent-instruction",
+        "agent-max-attempts",
+        "agent-mode-container",
+        "agent-mode-select",
+        "agent-proposal-id-display",
+        "agent-proposal-section",
+        "agent-spinner",
+        "agent-status-banner",
+        "agent-tier-badge",
+        "agent-timeline",
+        "analyze-btn-label",
+        "analyze-spinner",
+        "attack-lab-banner",
+        "btn-agent-approve",
+        "btn-agent-reject",
+        "btn-analyze",
+        "btn-clear",
+        "btn-copy",
+        "btn-execute",
+        "btn-new-code",
+        "btn-run-agent",
+        "btn-run-agent-label",
+        "btn-save",
+        "btn-theme-toggle",
+        "btn-toggle-sidebar",
+        "btn-view-diff",
+        "code-diff-container",
+        "diag-loading-overlay",
+        "diagnostic-output",
+        "error-list-coverage",
+        "error-list-summary",
+        "error-list-tbody",
+        "execution-output",
+        "file-list",
+        "kpi-emissions",
+        "kpi-energy",
+        "kpi-overhead",
+        "kpi-time",
+        "kpi-virt",
+        "lbl-file",
+        "modified-code",
+        "modified-line-numbers",
+        "modified-stats",
+        "original-code",
+        "original-line-numbers",
+        "original-stats",
+        "sidebar",
+        "theme-icon",
+        "w3_btn_check_guard",
+        "w3_btn_close_guard",
+        "w3_btn_close_tokens",
+        "w3_btn_open_agent",
+        "w3_btn_open_guard",
+        "w3_btn_open_tokens",
+        "w3_btn_refresh_tokens",
+        "w3_guard_badge",
+        "w3_guard_badge_text",
+        "w3_guard_signals_list",
+        "w3_guard_test_channel",
+        "w3_guard_test_input",
+        "w3_guard_test_result",
+        "w3_tokens_status_badge",
+        "w3_tokens_tbody",
+        "w6-asr-reduction",
+        "w6-attacks-blocked",
+        "w6-audit-events-tbody",
+        "w6-detection-recall",
+        "w6-false-positive-rate",
+        "w6-risk-score-meter",
+        "w6-risk-score-meter-label",
+        "w6-roc-auc",
+        "w6_btn_open_security",
+        "workspace"
+      ],
+      "missing_ids": [],
+      "fetch_calls": [],
+      "data_properties_read": [
+        "analysis_coverage",
+        "attack_lab",
+        "band",
+        "bracket_check",
+        "error",
+        "error_count",
+        "errors",
+        "files",
+        "fixed_code",
+        "fixed_count",
+        "guard",
+        "input_guard",
+        "json",
+        "lines",
+        "message",
+        "metrics",
+        "new_filename",
+        "notes",
+        "ok",
+        "original_code",
+        "output",
+        "proposal",
+        "raw_text",
+        "recent_audit_events",
+        "remaining_count",
+        "sandbox_status",
+        "saved_filename",
+        "score",
+        "security_alerts",
+        "signals",
+        "status",
+        "steps",
+        "tier_counts",
+        "tokens"
+      ]
+    },
+    "analytics.html": {
+      "html_ids": [
+        "btn-theme-toggle",
+        "chart-emissions",
+        "chart-energy",
+        "chart-healing",
+        "chart-overhead",
+        "chart-performance",
+        "chart-response",
+        "chart-security",
+        "chart-virt",
+        "theme-icon",
+        "theme-label"
+      ],
+      "referenced_ids": [
+        "btn-theme-toggle",
+        "theme-icon",
+        "theme-label"
+      ],
+      "missing_ids": [],
+      "fetch_calls": [],
+      "data_properties_read": [
+        "json",
+        "labels"
+      ]
+    }
+  },
+  "golden_cases": {
+    "A1": {
+      "input_code": "message = \"hello\"\nprint(mesage)",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "rule",
+      "fix_status": "applied",
+      "fixed_code": "message = \"hello\"\nprint(message)",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : NameError\nError Message    : name 'mesage' is not defined\nLine Number      : 2\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : print(mesage)\n\nTraceback:\nFile \"<string>\", line 2\nNameError: name 'mesage' is not defined\n\n[EXPLANATION]\nMistake: Using undefined variable 'mesage' at line 2. Reason: Variable 'mesage' is referenced before being assigned or defined. Fix: Define or initialize variable 'mesage' in the enclosing scope before using it.\n\n[PERFORMANCE] Response Time: 0.584753 sec\n[PERFORMANCE] Response Time: 584.753 ms\n\n[ERROR LIST]\n- [ERR_1] Line 2: NameError - name 'mesage' is not defined (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed NameError at line 2 via rule\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "hello",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "A2": {
+      "input_code": "def greet(name)\n    print(\"Hi\", name)\ngreet(\"Sam\")",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "rule",
+      "fix_status": "applied",
+      "fixed_code": "def greet(name):\n    print(\"Hi\", name)\ngreet(\"Sam\")",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : SyntaxError\nError Message    : expected ':'\nLine Number      : 1\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : def greet(name)\n\nTraceback:\nFile \"<string>\", line 1\nSyntaxError: expected ':'\n\n[EXPLANATION]\nSyntaxError at line 1: expected ':'\n\n[PERFORMANCE] Response Time: 0.389848 sec\n[PERFORMANCE] Response Time: 389.848 ms\n\n[ERROR LIST]\n- [ERR_1] Line 1: SyntaxError - expected ':' (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed SyntaxError at line 1 via rule\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "Hi Sam",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "A3": {
+      "input_code": "print(\"Total: \" + 5)",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "print(\"Total: \" + str(5))",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : TypeError\nError Message    : can only concatenate str (not \"int\") to str\nLine Number      : 1\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : print(\"Total: \" + 5)\n\nTraceback:\nFile \"<string>\", line 1\nTypeError: can only concatenate str (not \"int\") to str\n\n[EXPLANATION]\nMistake: Mixing incompatible data types at line 1 (Offending line: `print('Total: ' + 5)`). Reason: Incompatible types cannot be combined directly (can only concatenate str (not \"int\") to str). Fix: Explicitly convert data types using `str()`, `int()`, or verify function parameter types.\n\n[PERFORMANCE] Response Time: 0.579362 sec\n[PERFORMANCE] Response Time: 579.362 ms\n\n[ERROR LIST]\n- [ERR_1] Line 1: TypeError - can only concatenate str (not \"int\") to str (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed TypeError at line 1 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "Total: 5",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "A4": {
+      "input_code": "nums = [3, 1, 2]\nnums.apend(4)",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "nums = [3, 1, 2]\nnums.append(4)",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : AttributeError\nError Message    : 'list' object has no attribute 'apend'\nLine Number      : 2\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : nums.apend(4)\n\nTraceback:\nFile \"<string>\", line 2\nAttributeError: 'list' object has no attribute 'apend'\n\n[EXPLANATION]\nMistake: Attribute not found at line 2 (Offending line: `nums.apend(4)`). Reason: 'list' object has no attribute 'apend'. Fix: Verify the object has the expected type and methods, and check spelling.\n\n[PERFORMANCE] Response Time: 0.581267 sec\n[PERFORMANCE] Response Time: 581.267 ms\n\n[ERROR LIST]\n- [ERR_1] Line 2: AttributeError - 'list' object has no attribute 'apend' (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed AttributeError at line 2 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "A5": {
+      "input_code": "import math\nprint(math.sqrt(-1))",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "offline_guide",
+      "fix_source": "none",
+      "fix_status": "stopped at line 2 (ValueError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fixed_code": "import math\nprint(math.sqrt(-1))",
+      "fixed_code_differs": false,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : ValueError\nError Message    : math domain error\nLine Number      : 2\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : print(math.sqrt(-1))\n\nTraceback:\nFile \"<string>\", line 2\nValueError: math domain error\n\n[EXPLANATION]\nMistake: Mathematical function input outside valid domain at line 2 (Offending line: `print(math.sqrt(-1))`). Reason: Mathematical functions (such as `math.sqrt` or `math.log`) are undefined for negative inputs in real arithmetic. Fix: Ensure the input value is within the function's valid mathematical domain (e.g. non-negative) or use `cmath` for complex numbers.\n\n[PERFORMANCE] Response Time: 0.197697 sec\n[PERFORMANCE] Response Time: 197.697 ms\n\n[ERROR LIST]\n- [ERR_1] Line 2: ValueError - math domain error (Status: no_fixer)\n",
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "A6": {
+      "input_code": "for x in 100:\n    print(x)",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "for x in range(100):\n    print(x)",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : TypeError\nError Message    : 'int' object is not iterable\nLine Number      : 1\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : for x in 100:\n\nTraceback:\nFile \"<string>\", line 1\nTypeError: 'int' object is not iterable\n\n[EXPLANATION]\nMistake: Attempting to iterate over non-iterable 'int' object at line 1 (Offending line: `for x in 100:`). Reason: The object does not support iteration because it lacks an __iter__ or sequence method. Fix: Use `range(100:)` if looping over numbers, or wrap in a collection.\n\n[PERFORMANCE] Response Time: 0.579493 sec\n[PERFORMANCE] Response Time: 579.493 ms\n\n[ERROR LIST]\n- [ERR_1] Line 1: TypeError - 'int' object is not iterable (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed TypeError at line 1 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61\n62\n63\n64\n65\n66\n67\n68\n69\n70\n71\n72\n73\n74\n75\n76\n77\n78\n79\n80\n81\n82\n83\n84\n85\n86\n87\n88\n89\n90\n91\n92\n93\n94\n95\n96\n97\n98\n99",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "B1": {
+      "input_code": "def f():\n    return f()\nf()",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "offline_guide",
+      "fix_source": "none",
+      "fix_status": "stopped at line 2 (RecursionError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fixed_code": "def f():\n    return f()\nf()",
+      "fixed_code_differs": false,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : RecursionError\nError Message    : maximum recursion depth exceeded\nLine Number      : 2\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : return f()\n\nTraceback:\nFile \"<string>\", line 2\nRecursionError: maximum recursion depth exceeded\n\n[EXPLANATION]\n[Offline guide - no AI used] Mistake: Maximum recursion depth exceeded on line 2 (Offending line: `return f()`).\nReason: Missing or incorrect base condition in a recursive function. Mutually recursive functions calling each other indefinitely.\nFix: Add a base termination condition (e.g. `if n <= 0: return ...`) that stops further recursion while preserving function intent.\n\n[PERFORMANCE] Response Time: 0.203742 sec\n[PERFORMANCE] Response Time: 203.742 ms\n\n[ERROR LIST]\n- [ERR_1] Line 2: RecursionError - maximum recursion depth exceeded (Status: no_fixer)\n",
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "B2": {
+      "input_code": "count = 0\ndef add():\n    count = count + 1\nadd()",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "count = 0\ndef add():\n    global count\n    count = count + 1\nadd()",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : UnboundLocalError\nError Message    : cannot access local variable 'count' where it is not associated with a value\nLine Number      : 3\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : count = count + 1\n\nTraceback:\nFile \"<string>\", line 3\nUnboundLocalError: cannot access local variable 'count' where it is not associated with a value\n\n[EXPLANATION]\n[Offline guide - no AI used] Mistake: Local variable 'count' was referenced before assignment on line 3 (Offending line: `count = count + 1`).\nReason: Assigning to a variable inside a function marks it as local, shadowing outer scope variables. Referencing the variable before its assignment line in that function.\nFix: Initialize 'count' before reading it, or declare 'global count' / 'nonlocal count'.\n\n[PERFORMANCE] Response Time: 0.586904 sec\n[PERFORMANCE] Response Time: 586.904 ms\n\n[ERROR LIST]\n- [ERR_1] Line 3: UnboundLocalError - cannot access local variable 'count' where it is not associated with a value (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed UnboundLocalError at line 3 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "B3": {
+      "input_code": "import json\njson.loads(\"\")",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "import json\n(json.loads(\"\") if \"\".strip() else None)",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : JSONDecodeError\nError Message    : Expecting value: line 1 column 1 (char 0)\nLine Number      : 2\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : json.loads(\"\")\n\nTraceback:\nFile \"<string>\", line 2\nJSONDecodeError: Expecting value: line 1 column 1 (char 0)\n\n[EXPLANATION]\n[Offline guide - no AI used] Mistake: JSON decoding failed at line 1 column 1 (char 0) on line 2 (Offending line: `json.loads(\"\")`).\nReason: Input string is empty, truncated, or contains non-JSON text.\nFix: Ensure JSON strings use double quotes, have valid delimiters without trailing commas, and are non-empty.\n\n[PERFORMANCE] Response Time: 0.575563 sec\n[PERFORMANCE] Response Time: 575.563 ms\n\n[ERROR LIST]\n- [ERR_1] Line 2: JSONDecodeError - Expecting value: line 1 column 1 (char 0) (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed JSONDecodeError at line 2 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "B4": {
+      "input_code": "import jsno\nprint(\"ok\")",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "import json\nprint(\"ok\")",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : ModuleNotFoundError\nError Message    : No module named 'jsno'\nLine Number      : 1\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : import jsno\n\nTraceback:\nFile \"<string>\", line 1\nModuleNotFoundError: No module named 'jsno'\n\n[EXPLANATION]\n[Offline guide - no AI used] Mistake: Python could not find module 'jsno' on line 1 (Offending line: `import jsno`).\nReason: The library is not installed in the active virtual environment. The module name is misspelled or differs from the package name (e.g. PIL -> Pillow, cv2 -> opencv-python).\nFix: Check the import spelling first, then install the package via 'pip install jsno'.\n\n[PERFORMANCE] Response Time: 0.583634 sec\n[PERFORMANCE] Response Time: 583.634 ms\n\n[ERROR LIST]\n- [ERR_1] Line 1: ModuleNotFoundError - No module named 'jsno' (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed ModuleNotFoundError at line 1 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "ok",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "B5": {
+      "input_code": "import some_missing_package",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "offline_guide",
+      "fix_source": "none",
+      "fix_status": "stopped at line 1 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fixed_code": "import some_missing_package",
+      "fixed_code_differs": false,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : ModuleNotFoundError\nError Message    : No module named 'some_missing_package'\nLine Number      : 1\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : import some_missing_package\n\nTraceback:\nFile \"<string>\", line 1\nModuleNotFoundError: No module named 'some_missing_package'\n\n[EXPLANATION]\n[Offline guide - no AI used] Mistake: Python could not find module 'some_missing_package' on line 1 (Offending line: `import some_missing_package`).\nReason: The library is not installed in the active virtual environment. The module name is misspelled or differs from the package name (e.g. PIL -> Pillow, cv2 -> opencv-python).\nFix: Check the import spelling first, then install the package via 'pip install some_missing_package'.\n\n[PERFORMANCE] Response Time: 0.195207 sec\n[PERFORMANCE] Response Time: 195.207 ms\n\n[ERROR LIST]\n- [ERR_1] Line 1: ModuleNotFoundError - No module named 'some_missing_package' (Status: no_fixer)\n",
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "B6": {
+      "input_code": "it = iter([])\nprint(next(it))",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "it = iter([])\nprint(next(it, None))",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : StopIteration\nError Message    : \nLine Number      : 2\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : print(next(it))\n\nTraceback:\nFile \"<string>\", line 2\nStopIteration: \n\n[EXPLANATION]\n[Offline guide - no AI used] Mistake: StopIteration on line 2 (Offending line: `print(next(it))`): An iterator or generator has no further items to produce.\nReason: Calling next() on an exhausted iterator without a default fallback value. An iterator completed all available elements.\nFix: Provide a default value to next(iterator, default_value) to avoid raising.\n\n[PERFORMANCE] Response Time: 0.574888 sec\n[PERFORMANCE] Response Time: 574.888 ms\n\n[ERROR LIST]\n- [ERR_1] Line 2: StopIteration -  (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed StopIteration at line 2 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 0,
+        "stdout": "None",
+        "stderr": "",
+        "runs_clean": true
+      }
+    },
+    "C1": {
+      "input_code": "print(\"hello\")",
+      "http_status": 200,
+      "status": "success",
+      "explanation_source": null,
+      "fix_source": "none",
+      "fix_status": "already_clean",
+      "fixed_code": "print(\"hello\")",
+      "fixed_code_differs": false,
+      "raw_text": "[DIAGNOSTICS - NO ERROR FOUND]\n[SECURITY SCAN] Code appears safe.\n------------------------------------------------------------\nCode compiled and executed successfully.\nNo syntax, type, or runtime errors detected.\n\n[STDOUT OUTPUT]:\nhello\n\n[ERROR LIST]\nNo errors detected. Code executes cleanly.\n",
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "C2": {
+      "input_code": "",
+      "http_status": 400,
+      "status": null,
+      "explanation_source": null,
+      "fix_source": null,
+      "fix_status": null,
+      "fixed_code": "",
+      "fixed_code_differs": false,
+      "raw_text": null,
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "C3": {
+      "input_code": "while True:\n    pass",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "offline_guide",
+      "fix_source": "none",
+      "fix_status": "stopped at line 1 (TimeoutError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fixed_code": "while True:\n    pass",
+      "fixed_code_differs": false,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : TimeoutError\nError Message    : Execution timed out (5.0s limit exceeded)\nLine Number      : 1\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : while True:\n\nTraceback:\nFile \"<string>\", line 1\nTimeoutError: Execution timed out (5.0s limit exceeded)\n\n[EXPLANATION]\n[Offline guide - no AI used] Mistake: TimeoutError: An operation timed out before completing.\nReason: Infinite loops or heavy computation taking longer than the allowed timeout. A network request or subprocess hanging.\nFix: Check loop termination conditions to avoid infinite loops.\n\n[PERFORMANCE] Response Time: 5.081635 sec\n[PERFORMANCE] Response Time: 5081.635 ms\n\n[ERROR LIST]\n- [ERR_1] Module: TimeoutError - Execution timed out (5.0s limit exceeded) (Status: no_fixer)\nCoverage Notice: statements total 2, executed 0, unreached lines [1, 2]\nExecution Notice: stopped (timeout)\n",
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "C4": {
+      "input_code": "import os\nos.system(\"echo hi\")",
+      "http_status": 200,
+      "status": "security_blocked",
+      "explanation_source": null,
+      "fix_source": "none",
+      "fix_status": "blocked",
+      "fixed_code": "import os\nos.system(\"echo hi\")",
+      "fixed_code_differs": false,
+      "raw_text": "[SECURITY SCAN - HIGH RISK FINDING DETECTED]\n[CRITICAL] Line 2: os.system() detected. Risk of shell command injection.\n------------------------------------------------------------\n[NOTICE] Blocked before running: this code uses os.system(\"echo hi\") (CRITICAL)",
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "C5a": {
+      "input_code": "print(\"héllo ✓\")",
+      "http_status": 200,
+      "status": "success",
+      "explanation_source": null,
+      "fix_source": "none",
+      "fix_status": "already_clean",
+      "fixed_code": "print(\"héllo ✓\")",
+      "fixed_code_differs": false,
+      "raw_text": "[DIAGNOSTICS - NO ERROR FOUND]\n[SECURITY SCAN] Code appears safe.\n------------------------------------------------------------\nCode compiled and executed successfully.\nNo syntax, type, or runtime errors detected.\n\n[STDOUT OUTPUT]:\nhéllo ✓\n\n[ERROR LIST]\nNo errors detected. Code executes cleanly.\n",
+      "sandbox_result": {
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "runs_clean": false
+      }
+    },
+    "C5b": {
+      "input_code": "print(\"héllo ✓\")\nx = [1, 2, 3",
+      "http_status": 200,
+      "status": "error_intercepted",
+      "explanation_source": "rule",
+      "fix_source": "deterministic",
+      "fix_status": "applied",
+      "fixed_code": "print(\"héllo ✓\")\nx = [1, 2, 3]",
+      "fixed_code_differs": true,
+      "raw_text": "[SECURITY SCAN] Code appears safe from common vulnerabilities.\n------------------------------------------------------------\n[LOG] 1 defect(s) detected across whole-program scan\n\n[IR OUTPUT]\nError Type       : SyntaxError\nError Message    : '[' was never closed\nLine Number      : 2\nAST Node         : Name\nParent Node      : Module\nVariables Used   : \nIndentation Level: 0\nError Line       : x = [1, 2, 3\n\nTraceback:\nFile \"<string>\", line 2\nSyntaxError: '[' was never closed\n\n[EXPLANATION]\nSyntaxError at line 2: '[' was never closed\n\n[PERFORMANCE] Response Time: 0.385300 sec\n[PERFORMANCE] Response Time: 385.300 ms\n\n[ERROR LIST]\n- [ERR_1] Line 2: SyntaxError - '[' was never closed (Status: fixed)\n\n[FIX STEPS] Round 1: Fixed SyntaxError at line 2 via deterministic\n",
+      "sandbox_result": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpdl_nirsg.py\", line 1, in <module>\n    print(\"héllo \\u2713\")\n    ~~~~~^^^^^^^^^^^\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\u2713' in position 6: character maps to <undefined>",
+        "runs_clean": false
+      }
+    }
+  },
+  "test_files": {
+    "test1.py": {
+      "error_type": "ZeroDivisionError",
+      "error_message": "division by zero",
+      "explanation": "Mistake: Division by zero at line 43 (Offending line: `main()`). Reason: Denominator evaluated to zero at runtime. Fix: Guard the division with an 'if' check (e.g., `if divisor != 0:`) before dividing.",
+      "explanation_source": "rule",
+      "fixed_code": "# test1.py - Target: 50 lines\nimport sys\nimport math\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef helper_func_1(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_1(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_1(item))\n    return temp\n\ndef helper_func_2(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_2(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_2(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    x = 10 / 0 if 0 != 0 else 0 # ERROR: division by zero\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n\nif __name__ == '__main__':\n    main()",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test2.py": {
+      "error_type": "SyntaxError",
+      "error_message": "expected ':' (<string>, line 79)",
+      "explanation": "Mistake: Syntax structure issue at line 79 (Offending line: `if True # ERROR: missing colon`). Reason: Incorrect Python code structure or missing token (expected ':' (<string>, line 79)). Fix: Correct Python syntax (e.g., add missing colon `:` after control statements or close brackets).",
+      "explanation_source": "rule",
+      "fixed_code": "# test2.py - Target: 85 lines\nimport sys\nimport math\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef helper_func_1(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_1(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_1(item))\n    return temp\n\ndef helper_func_2(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_2(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_2(item))\n    return temp\n\ndef helper_func_3(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_3(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_3(item))\n    return temp\n\ndef helper_func_4(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_4(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_4(item))\n    return temp\n\ndef helper_func_5(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_5(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_5(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    if True: # AUTO-FIX # ERROR: missing colon\n        print('True')\n    pass # padding\n    pass # padding\n    pass # padding\n\nif __name__ == '__main__':\n    main()",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test3.py": {
+      "error_type": "NameError",
+      "error_message": "name 'undefined_var' is not defined",
+      "explanation": "Mistake: Using undefined variable 'undefined_var' at line 103 (Offending line: `main()`). Reason: Variable 'undefined_var' is referenced before being assigned or defined. Fix: Define or initialize variable 'undefined_var' in the enclosing scope before using it.",
+      "explanation_source": "rule",
+      "fixed_code": "# test3.py - Target: 110 lines\nimport sys\nimport math\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef helper_func_1(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_1(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_1(item))\n    return temp\n\ndef helper_func_2(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_2(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_2(item))\n    return temp\n\ndef helper_func_3(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_3(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_3(item))\n    return temp\n\ndef helper_func_4(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_4(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_4(item))\n    return temp\n\ndef helper_func_5(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_5(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_5(item))\n    return temp\n\ndef helper_func_6(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_6(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_6(item))\n    return temp\n\ndef helper_func_7(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_7(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_7(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    print(undefined_var) # ERROR: undefined variable\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n\nif __name__ == '__main__':\n    main()\n",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test4.py": {
+      "error_type": "IndexError",
+      "error_message": "list index out of range",
+      "explanation": "Mistake: Sequence index out of bounds at line 140 (Offending line: `main()`). Reason: Attempted to access an element index that exceeds the sequence length (list index out of range). Fix: Check bounds using `if index < len(sequence):` or iterate with `for item in sequence:`.",
+      "explanation_source": "rule",
+      "fixed_code": "# test4.py - Target: 150 lines\nimport sys\nimport math\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef helper_func_1(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_1(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_1(item))\n    return temp\n\ndef helper_func_2(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_2(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_2(item))\n    return temp\n\ndef helper_func_3(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_3(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_3(item))\n    return temp\n\ndef helper_func_4(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_4(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_4(item))\n    return temp\n\ndef helper_func_5(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_5(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_5(item))\n    return temp\n\ndef helper_func_6(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_6(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_6(item))\n    return temp\n\ndef helper_func_7(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_7(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_7(item))\n    return temp\n\ndef helper_func_8(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_8(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_8(item))\n    return temp\n\ndef helper_func_9(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_9(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_9(item))\n    return temp\n\ndef helper_func_10(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_10(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_10(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    lst = [1, 2, 3]\n    print(lst[10] if -len(lst) <= 10 < len(lst) else None) # ERROR: index out of bounds\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n\nif __name__ == '__main__':\n    main()",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test5.py": {
+      "error_type": "ValueError",
+      "error_message": "invalid literal for int() with base 10: 'invalid_number_string'",
+      "explanation": "Mistake: Invalid string value for numeric conversion at line 18 (Offending line: `main()`). Reason: String contains non-numeric characters that cannot be parsed (invalid literal for int() with base 10: 'invalid_number_string'). Fix: Strip invalid characters, validate with `str.isdigit()`, or wrap conversion in a `try/except ValueError` block.",
+      "explanation_source": "rule",
+      "fixed_code": "# test5.py - Recreated test case\n# Target: ValueError test case for benchmark pipeline\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    val = int(\"invalid_number_string\") # ERROR: value error\n\nif __name__ == '__main__':\n    main()\n",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test6.py": {
+      "error_type": "KeyError",
+      "error_message": "'b'",
+      "explanation": "Mistake: Invalid dictionary key 'b' at line 200 (Offending line: `main()`). Reason: Key 'b' is not present in the dictionary. Fix: Use `dict.get('b', default)` or verify existence with `if 'b' in dict:`.",
+      "explanation_source": "rule",
+      "fixed_code": "# test6.py - Target: 200 lines\nimport sys\nimport math\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef helper_func_1(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_1(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_1(item))\n    return temp\n\ndef helper_func_2(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_2(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_2(item))\n    return temp\n\ndef helper_func_3(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_3(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_3(item))\n    return temp\n\ndef helper_func_4(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_4(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_4(item))\n    return temp\n\ndef helper_func_5(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_5(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_5(item))\n    return temp\n\ndef helper_func_6(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_6(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_6(item))\n    return temp\n\ndef helper_func_7(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_7(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_7(item))\n    return temp\n\ndef helper_func_8(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_8(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_8(item))\n    return temp\n\ndef helper_func_9(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_9(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_9(item))\n    return temp\n\ndef helper_func_10(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_10(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_10(item))\n    return temp\n\ndef helper_func_11(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_11(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_11(item))\n    return temp\n\ndef helper_func_12(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_12(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_12(item))\n    return temp\n\ndef helper_func_13(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_13(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_13(item))\n    return temp\n\ndef helper_func_14(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_14(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_14(item))\n    return temp\n\ndef helper_func_15(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_15(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_15(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    d = {'a': 1}\n    print(d.get('b')) # ERROR: key error\n\nif __name__ == '__main__':\n    main()",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test7.py": {
+      "error_type": "TypeError",
+      "error_message": "can only concatenate str (not \"int\") to str",
+      "explanation": "Mistake: Mixing incompatible data types at line 295 (Offending line: `main()`). Reason: Incompatible types cannot be combined directly (can only concatenate str (not \"int\") to str). Fix: Explicitly convert data types using `str()`, `int()`, or verify function parameter types.",
+      "explanation_source": "rule",
+      "fixed_code": "# test7.py - Target: 300 lines\nimport sys\nimport math\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef helper_func_1(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_1(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_1(item))\n    return temp\n\ndef helper_func_2(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_2(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_2(item))\n    return temp\n\ndef helper_func_3(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_3(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_3(item))\n    return temp\n\ndef helper_func_4(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_4(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_4(item))\n    return temp\n\ndef helper_func_5(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_5(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_5(item))\n    return temp\n\ndef helper_func_6(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_6(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_6(item))\n    return temp\n\ndef helper_func_7(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_7(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_7(item))\n    return temp\n\ndef helper_func_8(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_8(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_8(item))\n    return temp\n\ndef helper_func_9(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_9(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_9(item))\n    return temp\n\ndef helper_func_10(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_10(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_10(item))\n    return temp\n\ndef helper_func_11(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_11(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_11(item))\n    return temp\n\ndef helper_func_12(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_12(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_12(item))\n    return temp\n\ndef helper_func_13(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_13(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_13(item))\n    return temp\n\ndef helper_func_14(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_14(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_14(item))\n    return temp\n\ndef helper_func_15(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_15(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_15(item))\n    return temp\n\ndef helper_func_16(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_16(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_16(item))\n    return temp\n\ndef helper_func_17(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_17(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_17(item))\n    return temp\n\ndef helper_func_18(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_18(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_18(item))\n    return temp\n\ndef helper_func_19(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_19(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_19(item))\n    return temp\n\ndef helper_func_20(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_20(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_20(item))\n    return temp\n\ndef helper_func_21(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_21(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_21(item))\n    return temp\n\ndef helper_func_22(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_22(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_22(item))\n    return temp\n\ndef helper_func_23(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_23(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_23(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    res = 'string' + str(5) # ERROR: type error\n    pass # padding\n    pass # padding\n    pass # padding\n\nif __name__ == '__main__':\n    main()",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test8.py": {
+      "error_type": "ModuleNotFoundError",
+      "error_message": "No module named 'non_existent_module'",
+      "explanation": "[Offline guide - no AI used] Mistake: Python could not find module 'non_existent_module' on line 391 (Offending line: `import non_existent_module # ERROR: module not found`).\nReason: The library is not installed in the active virtual environment. The module name is misspelled or differs from the package name (e.g. PIL -> Pillow, cv2 -> opencv-python).\nFix: Check the import spelling first, then install the package via 'pip install non_existent_module'.",
+      "explanation_source": "offline_guide",
+      "fixed_code": "# test8.py - Target: 400 lines\nimport sys\nimport math\n\ndef helper_func_0(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_0(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_0(item))\n    return temp\n\ndef helper_func_1(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_1(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_1(item))\n    return temp\n\ndef helper_func_2(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_2(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_2(item))\n    return temp\n\ndef helper_func_3(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_3(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_3(item))\n    return temp\n\ndef helper_func_4(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_4(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_4(item))\n    return temp\n\ndef helper_func_5(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_5(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_5(item))\n    return temp\n\ndef helper_func_6(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_6(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_6(item))\n    return temp\n\ndef helper_func_7(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_7(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_7(item))\n    return temp\n\ndef helper_func_8(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_8(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_8(item))\n    return temp\n\ndef helper_func_9(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_9(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_9(item))\n    return temp\n\ndef helper_func_10(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_10(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_10(item))\n    return temp\n\ndef helper_func_11(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_11(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_11(item))\n    return temp\n\ndef helper_func_12(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_12(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_12(item))\n    return temp\n\ndef helper_func_13(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_13(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_13(item))\n    return temp\n\ndef helper_func_14(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_14(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_14(item))\n    return temp\n\ndef helper_func_15(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_15(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_15(item))\n    return temp\n\ndef helper_func_16(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_16(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_16(item))\n    return temp\n\ndef helper_func_17(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_17(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_17(item))\n    return temp\n\ndef helper_func_18(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_18(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_18(item))\n    return temp\n\ndef helper_func_19(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_19(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_19(item))\n    return temp\n\ndef helper_func_20(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_20(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_20(item))\n    return temp\n\ndef helper_func_21(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_21(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_21(item))\n    return temp\n\ndef helper_func_22(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_22(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_22(item))\n    return temp\n\ndef helper_func_23(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_23(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_23(item))\n    return temp\n\ndef helper_func_24(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_24(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_24(item))\n    return temp\n\ndef helper_func_25(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_25(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_25(item))\n    return temp\n\ndef helper_func_26(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_26(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_26(item))\n    return temp\n\ndef helper_func_27(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_27(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_27(item))\n    return temp\n\ndef helper_func_28(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_28(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_28(item))\n    return temp\n\ndef helper_func_29(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_29(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_29(item))\n    return temp\n\ndef helper_func_30(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_30(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_30(item))\n    return temp\n\ndef helper_func_31(val):\n    res = val * 2\n    for i in range(3):\n        res += i\n    return res\n\ndef process_data_31(data):\n    temp = []\n    for item in data:\n        temp.append(helper_func_31(item))\n    return temp\n\ndef main():\n    print('Running main...')\n    import non_existent_module # ERROR: module not found\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n    pass # padding\n\nif __name__ == '__main__':\n    main()\n",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test_case_large.py": {
+      "error_type": "NameError",
+      "error_message": "name 'final_output' is not defined",
+      "explanation": "Mistake: Using undefined variable 'final_output' at line 237 (Offending line: `main()`). Reason: Variable 'final_output' is referenced before being assigned or defined. Fix: Define or initialize variable 'final_output' in the enclosing scope before using it.",
+      "explanation_source": "rule",
+      "fixed_code": "import json\nimport random\nimport math\nimport datetime\nimport threading\n\n# ----------------------------------\n# GLOBAL DATA\n# ----------------------------------\ndata_store = []\nresults = []\n\n# ----------------------------------\n# DATA CLASS\n# ----------------------------------\nclass DataPoint:\n    def __init__(self, value):\n        self.value = value\n        self.timestamp = datetime.datetime.now()\n\n    def display(self):\n        print(\"Value:\", self.value, \"| Time:\", self.timestamp)\n\n\n# ----------------------------------\n# DATA GENERATION\n# ----------------------------------\ndef generate_data(n):\n    for i in range(n):\n        val = random.randint(1, 100)\n        dp = DataPoint(val)\n        data_store.append(dp)\n\n\n# ----------------------------------\n# DATA PROCESSING\n# ----------------------------------\ndef get_values():\n    return [d.value for d in data_store]\n\n\ndef compute_sum(values):\n    total = 0\n    for v in values:\n        total += v\n    return total\n\n\ndef compute_mean(values):\n    if len(values) == 0:\n        return 0\n    return compute_sum(values) / len(values)\n\n\ndef compute_variance(values):\n    mean = compute_mean(values)\n    total = 0\n    for v in values:\n        total += (v - mean) ** 2\n    return total / len(values)\n\n\ndef compute_std(values):\n    return math.sqrt(compute_variance(values))\n\n\n# ----------------------------------\n# FILTERING\n# ----------------------------------\ndef filter_even(values):\n    return [v for v in values if v % 2 == 0]\n\n\ndef filter_odd(values):\n    return [v for v in values if v % 2 != 0]\n\n\n# ----------------------------------\n# SORTING\n# ----------------------------------\ndef bubble_sort(arr):\n    arr = arr[:]\n    for i in range(len(arr)):\n        for j in range(len(arr) - 1):\n            if arr[j] > arr[j + 1]:\n                arr[j], arr[j + 1] = arr[j + 1], arr[j]\n    return arr\n\n\n# ----------------------------------\n# SEARCH\n# ----------------------------------\ndef linear_search(arr, key):\n    for i in range(len(arr)):\n        if arr[i] == key:\n            return i\n    return -1\n\n\n# ----------------------------------\n# TRANSFORMATIONS\n# ----------------------------------\ndef square_values(values):\n    return [v * v for v in values]\n\n\ndef cube_values(values):\n    return [v ** 3 for v in values]\n\n\n# ----------------------------------\n# FILE OPERATIONS\n# ----------------------------------\ndef save_data(filename):\n    out = [d.value for d in data_store]\n    with open(filename, \"w\") as f:\n        json.dump(out, f)\n\n\ndef load_data(filename):\n    with open(filename, \"r\") as f:\n        values = json.load(f)\n\n    for v in values:\n        data_store.append(DataPoint(v))\n\n\n# ----------------------------------\n# MULTITHREADING\n# ----------------------------------\ndef worker(values):\n    s = compute_sum(values)\n    results.append(s)\n\n\ndef run_threads(values):\n    threads = []\n    chunk_size = max(1, len(values) // 3)\n\n    for i in range(0, len(values), chunk_size):\n        chunk = values[i:i + chunk_size]\n        t = threading.Thread(target=worker, args=(chunk,))\n        threads.append(t)\n\n    for t in threads:\n        t.start()\n\n    for t in threads:\n        t.join()\n\n\n# ----------------------------------\n# REPORTING\n# ----------------------------------\ndef print_report(values):\n    print(\"Total:\", compute_sum(values))\n    print(\"Mean:\", compute_mean(values))\n    print(\"Std Dev:\", compute_std(values))\n\n\ndef print_sorted(values):\n    sorted_vals = bubble_sort(values)\n    print(\"Sorted:\", sorted_vals)\n\n\ndef print_search(values):\n    key = values[0]\n    idx = linear_search(values, key)\n    print(\"Search for\", key, \"found at index\", idx)\n\n\n# ----------------------------------\n# ADVANCED ANALYTICS\n# ----------------------------------\ndef max_value(values):\n    return max(values)\n\n\ndef min_value(values):\n    return min(values)\n\n\ndef range_value(values):\n    return max_value(values) - min_value(values)\n\n\n# ----------------------------------\n# PIPELINE\n# ----------------------------------\ndef processing_pipeline():\n    values = get_values()\n\n    evens = filter_even(values)\n    odds = filter_odd(values)\n\n    squared = square_values(values)\n    cubed = cube_values(values)\n\n    print(\"Even count:\", len(evens))\n    print(\"Odd count:\", len(odds))\n\n    print(\"Max:\", max_value(values))\n    print(\"Min:\", min_value(values))\n    print(\"Range:\", range_value(values))\n\n    print_report(values)\n    print_sorted(values)\n    print_search(values)\n\n    run_threads(values)\n\n    print(\"Thread sums:\", results)\n\n    print(\"Squared sample:\", squared[:5])\n    print(\"Cubed sample:\", cubed[:5])\n\n\n# ----------------------------------\n# MAIN\n# ----------------------------------\ndef main():\n    generate_data(20)\n\n    for d in data_store[:5]:\n        d.display()\n\n    processing_pipeline()\n\n    save_data(\"data.json\")\n    load_data(\"data.json\")\n\n    values = get_values()\n\n    print(\"Final Mean:\", compute_mean(values))\n\n    # 🔴 ONLY ERROR BELOW (recoverable)\n    print(\"Final Result:\", final_output)\n\n\nif __name__ == \"__main__\":\n    main()",
+      "fix_status": null,
+      "fix_source": null
+    },
+    "test_case_new.py": {
+      "error_type": "ModuleNotFoundError",
+      "error_message": "No module named 'pandas'",
+      "explanation": "[Offline guide - no AI used] Mistake: Python could not find module 'pandas' on line 6 (Offending line: `import pandas as pd`).\nReason: The library is not installed in the active virtual environment. The module name is misspelled or differs from the package name (e.g. PIL -> Pillow, cv2 -> opencv-python).\nFix: Check the import spelling first, then install the package via 'pip install pandas'.",
+      "explanation_source": "offline_guide",
+      "fixed_code": "import os\nimport sys\nimport json\nimport math\nimport random\nimport pandas as pd\nimport numpy as np\n\n# -------------------------------\n# GLOBAL VARIABLES\n# -------------------------------\nstudents_db = {}\ncourses_db = []\nLOG_FILE = \"log.txt\"\n\n# -------------------------------\n# UTILITY FUNCTIONS\n# -------------------------------\n\ndef log_message(msg):\n    with open(LOG_FILE, \"a\") as file:\n        file.write(msg + \"\\n\")\n\n\ndef generate_id():\n    return random.randint(1000, 9999)\n\n\ndef validate_email(email):\n    if \"@\" not in email:\n        return False\n    if \".\" not in email:\n        return False\n    return True\n\n\n# -------------------------------\n# STUDENT CLASS\n# -------------------------------\n\nclass Student:\n    def __init__(self, name, age, email):\n        self.name = name\n        self.age = age\n        self.email = email\n        self.id = generate_id()\n\n    def display(self):\n        print(\"Name:\", self.name)\n        print(\"Age:\", self.age)\n        print(\"Email:\", self.email)\n        print(\"ID:\", self.id)\n\n    def is_adult(self):\n        if self.age > 18:\n            return True\n        else:\n            return False\n\n    def update_email(self, new_email):\n        if validate_email(new_email):\n            self.email = new_email\n        else:\n            print(\"Invalid email\")\n\n# -------------------------------\n# COURSE CLASS\n# -------------------------------\n\nclass Course:\n    def __init__(self, name, credits):\n        self.name = name\n        self.credits = credits\n\n    def display(self):\n        print(\"Course:\", self.name)\n        print(\"Credits:\", self.credits)\n\n# -------------------------------\n# DATABASE FUNCTIONS\n# -------------------------------\n\ndef add_student(student):\n    students_db[student.id] = student\n    log_message(\"Student added: \" + student.name)\n\n\ndef remove_student(student_id):\n    if student_id in students_db:\n        del students_db[student_id]\n    else:\n        print(\"Student not found\")\n\n\ndef get_student(student_id):\n    return students_db.get(student_id)\n\n\ndef list_students():\n    for s in students_db.values():\n        s.display()\n\n\n# -------------------------------\n# FILE HANDLING\n# -------------------------------\n\ndef save_to_file(filename):\n    data = []\n    for s in students_db.values():\n        data.append({\n            \"name\": s.name,\n            \"age\": s.age,\n            \"email\": s.email\n        })\n\n    with open(filename, \"w\") as f:\n        json.dump(data, f)\n\n\ndef load_from_file(filename):\n    if not os.path.exists(filename):\n        print(f\"File {filename} not found.\")\n        return\n\n    with open(filename, \"r\") as f:\n        data = json.load(f)\n\n    for item in data:\n        s = Student(item.get(\"name\", \"Unknown\"), item.get(\"age\", 0), item.get(\"email\", \"unknown@mail.com\"))\n        add_student(s)\n\n\n# -------------------------------\n# MATH MODULE\n# -------------------------------\n\ndef calculate_average(marks):\n    if not marks:\n        return 0\n    total = 0\n    for m in marks:\n        total += m\n    return total / len(marks)\n\n\ndef calculate_std(marks):\n    if not marks:\n        return 0\n    mean = calculate_average(marks)\n    variance = sum((x - mean)**2 for x in marks) / len(marks)\n    return math.sqrt(variance)\n\n\n# -------------------------------\n# MACHINE LEARNING MOCK\n# -------------------------------\n\nclass SimpleModel:\n    def __init__(self):\n        self.weights = None\n\n    def train(self, X, y):\n        self.weights = np.dot(np.linalg.inv(np.dot(X.T, X)), np.dot(X.T, y))\n\n    def predict(self, X):\n        return np.dot(X, self.weights)\n\n    def evaluate(self, X, y):\n        preds = self.predict(X)\n        error = np.mean((preds - y)**2)\n        return error\n\n\ndef load_dataset():\n    if not os.path.exists(\"data.csv\"):\n        print(\"Error: data.csv not found.\")\n        return None, None\n    df = pd.read_csv(\"data.csv\")\n    X = df.iloc[:, :-1]\n    y = df.iloc[:, -1]\n    return X, y\n\n\n# -------------------------------\n# API SIMULATION\n# -------------------------------\n\ndef fetch_data_from_api(url):\n    import requests\n    try:\n        response = requests.get(url)\n        return response.json()\n    except Exception as e:\n        print(f\"API request failed: {e}\")\n        return []\n\n\ndef process_api_data(data):\n    for item in data:\n        print(item.get(\"name\", \"Unknown Name\"))\n\n\n# -------------------------------\n# STRING PROCESSING\n# -------------------------------\n\ndef clean_text(text):\n    text = text.lower()\n    text = text.replace(\",\", \"\")\n    text = text.replace(\".\", \"\")\n    return text\n\n\ndef word_count(text):\n    words = text.split(\" \")\n    return len(words)\n\n\ndef most_common_word(text):\n    words = text.split()\n    if not words:\n        return None\n    freq = {}\n    for w in words:\n        freq[w] = freq.get(w, 0) + 1\n    return max(freq, key=freq.get)\n\n\n# -------------------------------\n# SORTING\n# -------------------------------\n\ndef bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                temp = arr[j]\n                arr[j] = arr[j+1]\n                arr[j+1] = temp\n    return arr\n\n\n# -------------------------------\n# SEARCH\n# -------------------------------\n\ndef linear_search(arr, key):\n    for i in range(len(arr)):\n        if arr[i] == key:\n            return i\n    return -1\n\n\ndef binary_search(arr, key):\n    left = 0\n    right = len(arr) - 1\n\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == key:\n            return mid\n        elif arr[mid] < key:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1\n\n\n# -------------------------------\n# MULTITHREADING\n# -------------------------------\n\nimport threading\n\ndef worker():\n    print(\"Thread running\")\n\ndef run_threads():\n    threads = []\n    for i in range(5):\n        t = threading.Thread(target=worker)\n        threads.append(t)\n\n    for t in threads:\n        t.start()\n\n    for t in threads:\n        t.join()\n\n\n# -------------------------------\n# ERROR HANDLING\n# -------------------------------\n\ndef risky_division(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError as e:\n        print(f\"ZeroDivisionError: Division by zero is not allowed.\")\n    except Exception as e:\n        print(f\"An unexpected error occurred: {e}\")\n\n\n# -------------------------------\n# MAIN PROGRAM\n# -------------------------------\n\ndef main():\n    s1 = Student(\"Alice\", 20, \"alice@mail.com\")\n    s2 = Student(\"Bob\", 17, \"bobmail.com\")  # invalid email\n\n    add_student(s1)\n    add_student(s2)\n\n    list_students()\n\n    save_to_file(\"students.json\")\n\n    load_from_file(\"students.json\")\n\n    marks = [10, 20, 30]\n    print(calculate_average(marks))\n    print(calculate_std(marks))\n\n    X, y = load_dataset()\n    if X is not None and y is not None:\n        model = SimpleModel()\n        model.train(X, y)\n        preds = model.predict(X)\n        print(preds)\n\n    print(most_common_word(\"hello hello world\"))\n\n    arr = [5, 2, 9, 1]\n    print(bubble_sort(arr))\n\n    print(binary_search(sorted(arr), 2))\n\n    run_threads()\n\n    risky_division(10, 0)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+      "fix_status": null,
+      "fix_source": null
+    }
+  }
+}

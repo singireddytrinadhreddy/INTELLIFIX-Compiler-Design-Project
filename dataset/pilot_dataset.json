@@ -1,0 +1,1258 @@
+[
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "x = 10 / 0",
+    "mistake": "Dividing 10 by literal 0.",
+    "reason": "Python raises ZeroDivisionError when divisor is exactly zero.",
+    "fix": "Guard: if divisor != 0: result = 10 / divisor.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "a = 5; b = 0\nprint(a // b)",
+    "mistake": "Integer floor-division by zero.",
+    "reason": "Floor-division // raises ZeroDivisionError when right operand is 0.",
+    "fix": "Check b != 0 before dividing.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "def rate(total, count):\n    return total / count\nrate(100, 0)",
+    "mistake": "Calling rate() with count=0.",
+    "reason": "Function divides by count which is 0.",
+    "fix": "Add: if count == 0: return 0",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "nums = [4, 2, 0]\nresult = 8 / nums[2]",
+    "mistake": "Using third list element (0) as divisor.",
+    "reason": "nums[2] is 0; ZeroDivisionError.",
+    "fix": "Check nums[2] != 0 before dividing.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "x = int('0')\ny = 9 / x",
+    "mistake": "Dividing by variable parsed from '0'.",
+    "reason": "x is 0 after parsing.",
+    "fix": "Validate x != 0 after parsing.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "d = {'a': 0}\nprint(1 / d['a'])",
+    "mistake": "Dividing by dict value that is 0.",
+    "reason": "Key 'a' maps to 0.",
+    "fix": "Validate dict value is non-zero.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "for i in range(3, -1, -1):\n    print(10 / i)",
+    "mistake": "Loop divides by i which reaches 0.",
+    "reason": "ZeroDivisionError when i becomes 0.",
+    "fix": "Add: if i != 0: before dividing.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "n = 5\nwhile n >= 0:\n    print(1 / n)\n    n -= 1",
+    "mistake": "While loop divides by n which hits 0.",
+    "reason": "ZeroDivisionError when n is 0.",
+    "fix": "Change condition to n > 0.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "def percent(part, total):\n    return (part / total) * 100\npercent(0, 0)",
+    "mistake": "Passing total=0 to percentage function.",
+    "reason": "Division by zero in return expression.",
+    "fix": "Add: if total == 0: return 0.0",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "x = 10\ny = x - 10\nprint(x / y)",
+    "mistake": "y evaluates to 0 (x minus x).",
+    "reason": "x - 10 is 0 when x=10.",
+    "fix": "Ensure y is non-zero.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "def inverse(n):\n    return 1 / n\nresult = inverse(0)",
+    "mistake": "Calling inverse(0).",
+    "reason": "1/0 is undefined.",
+    "fix": "Raise ValueError for n==0.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "total = 0\ncount = 0\nmean = total / count",
+    "mistake": "Computing mean with both zero.",
+    "reason": "0/0 triggers ZeroDivisionError.",
+    "fix": "Check if count > 0 before dividing.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "result = 3 % 0",
+    "mistake": "Modulo with 0 as divisor.",
+    "reason": "% also raises ZeroDivisionError for 0.",
+    "fix": "Ensure modulo divisor is non-zero.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "x = 2.0\ny = x - 2.0\nprint(x / y)",
+    "mistake": "Float subtraction yields 0.0 used as divisor.",
+    "reason": "0.0 as divisor raises ZeroDivisionError.",
+    "fix": "Guard with: if y != 0.0:",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "scores = []\nprint(sum(scores) / len(scores))",
+    "mistake": "Dividing sum of empty list by its length (0).",
+    "reason": "len([]) is 0.",
+    "fix": "Check if scores: before computing average.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "a = 4; b = 2\nresult = a // (b - 2)",
+    "mistake": "Denominator b-2 evaluates to 0.",
+    "reason": "Floor-division by 0.",
+    "fix": "Validate denominator before dividing.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "def safe_div(a, b):\n    return a / b\nprint(safe_div(7, 7 - 7))",
+    "mistake": "Argument 7-7 evaluates to 0.",
+    "reason": "Passing 0 as divisor causes ZeroDivisionError.",
+    "fix": "Validate arguments before calling.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "n = 10\nfactors = [f for f in range(1, n) if n % f == 0]\nprint(n % 0)",
+    "mistake": "Explicitly computing n % 0.",
+    "reason": "n % 0 raises ZeroDivisionError.",
+    "fix": "Never use 0 as modulo operand.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "import math\nangle = 0\nresult = 1 / math.sin(angle)",
+    "mistake": "sin(0) is 0; dividing raises ZeroDivisionError.",
+    "reason": "math.sin(0) returns 0.0.",
+    "fix": "Check math.sin(angle) != 0 before dividing.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ZeroDivisionError",
+    "snippet": "x = 0\ny = 0\nprint((x + y) / (x - y))",
+    "mistake": "Denominator x - y is 0 when x == y == 0.",
+    "reason": "0/0 triggers ZeroDivisionError.",
+    "fix": "Validate denominator is non-zero.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "print(mesage)",
+    "mistake": "Using 'mesage' which was never defined.",
+    "reason": "Python cannot find 'mesage'; typo for 'message'.",
+    "fix": "Define: message = 'Hello' then print(message).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "x = 5\nprint(X)",
+    "mistake": "Using X (uppercase) when variable is x (lowercase).",
+    "reason": "Python identifiers are case-sensitive.",
+    "fix": "Change print(X) to print(x).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "def greet():\n    name = 'Alice'\ngreet()\nprint(name)",
+    "mistake": "Accessing name outside function where defined.",
+    "reason": "name is local to greet().",
+    "fix": "Return name and capture: name = greet().",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "for i in range(5):\n    pass\nprint(total)",
+    "mistake": "Referencing total which was never assigned.",
+    "reason": "total has no binding anywhere.",
+    "fix": "Initialize total = 0 before loop.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "class Dog:\n    def bark(self):\n        return sound\nDog().bark()",
+    "mistake": "Referencing sound inside method where not defined.",
+    "reason": "sound is not local, attribute, or module-level.",
+    "fix": "Pass sound as parameter.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "pint(42)",
+    "mistake": "Calling pint instead of built-in print.",
+    "reason": "pint is not a defined name.",
+    "fix": "Replace pint(42) with print(42).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "numbers = [1, 2, 3]\nprint(numbres)",
+    "mistake": "Accessing numbres; typo for numbers.",
+    "reason": "Python finds no binding for numbres.",
+    "fix": "Correct typo: print(numbers).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "def compute():\n    result = 0\ncompute()\nprint(result)",
+    "mistake": "result is local to compute() and inaccessible outside.",
+    "reason": "Local variables do not leak into module scope.",
+    "fix": "Return value and assign: result = compute().",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "total = sum(nubmers)\nnubmers = [1, 2, 3]",
+    "mistake": "Using nubmers before it is assigned.",
+    "reason": "Python evaluates top-to-bottom; nubmers is unbound.",
+    "fix": "Define numbers first; fix typo.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "y = x + 1",
+    "mistake": "Using x without defining it.",
+    "reason": "No assignment to x anywhere.",
+    "fix": "Assign first: x = 0; y = x + 1.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "def square(n):\n    return n ** 2\nprint(sqaure(5))",
+    "mistake": "Calling sqaure; typo for square.",
+    "reason": "sqaure is not found.",
+    "fix": "Fix typo: print(square(5)).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "MAX = 100\nprint(max_val)",
+    "mistake": "Using max_val when constant is MAX.",
+    "reason": "Different name; Python does not auto-alias.",
+    "fix": "Use correct name: print(MAX).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "class Counter:\n    count = 0\nc = Counter()\nprint(count)",
+    "mistake": "Accessing bare count instead of Counter.count.",
+    "reason": "count is class attribute, not module-level.",
+    "fix": "Use Counter.count or c.count.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "items = [10, 20, 30]\nfor item in items:\n    running_total += item",
+    "mistake": "Using running_total without initializing.",
+    "reason": "running_total has no initial binding.",
+    "fix": "Initialize before loop: running_total = 0.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "a = 1\nb = 2\nc = a + b + d",
+    "mistake": "Adding undefined variable d.",
+    "reason": "d has never been assigned.",
+    "fix": "Define d before use: d = 3.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "data = [3, 1, 4]\nsorted_data = sroted",
+    "mistake": "Assigning from sroted; typo for sorted.",
+    "reason": "Python looks up sroted as name; not found.",
+    "fix": "Correct: sorted_data = sorted(data).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "pi = 3.14159\ncircle_area = radius * radius * pi\nradius = 5",
+    "mistake": "Using radius before it is assigned on next line.",
+    "reason": "Python evaluates RHS before assignment below.",
+    "fix": "Swap lines: define radius = 5 first.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "def area(r):\n    return PI * r * r\narea(5)",
+    "mistake": "Using PI (uppercase) which is not defined.",
+    "reason": "PI is not defined in any scope.",
+    "fix": "Define PI = 3.14159 or use math.pi.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "NameError",
+    "snippet": "result = multiply(4, 5)\ndef multiply(a, b):\n    return a * b",
+    "mistake": "Calling multiply before def is reached.",
+    "reason": "Function definitions are not hoisted in plain scripts.",
+    "fix": "Move def multiply block above the call.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "print('Value: ' + 42)",
+    "mistake": "Concatenating string with integer using +.",
+    "reason": "Python + cannot implicitly convert int to str.",
+    "fix": "Convert: print('Value: ' + str(42)).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "x = 'hello'\ny = x + 5",
+    "mistake": "Adding integer to string variable.",
+    "reason": "+ on str and int is undefined.",
+    "fix": "Convert: y = x + str(5).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "result = len(42)",
+    "mistake": "Calling len() on an integer.",
+    "reason": "len() requires a sequence; int is not.",
+    "fix": "Pass sequence: len(str(42)).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "nums = [1, 2, 3]\nprint(nums + 4)",
+    "mistake": "Concatenating list with integer using +.",
+    "reason": "List + requires another list.",
+    "fix": "Use nums + [4] or nums.append(4).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "def add(a, b):\n    return a + b\nadd(1, 2, 3)",
+    "mistake": "Calling add() with 3 args when it accepts 2.",
+    "reason": "Mismatched positional argument count.",
+    "fix": "Match call: add(1, 2).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "x = None\nprint(x + 1)",
+    "mistake": "Adding integer to None.",
+    "reason": "Arithmetic with None is undefined.",
+    "fix": "Initialize x to a numeric value.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "t = (1, 2, 3)\nt[0] = 10",
+    "mistake": "Assigning to index of a tuple.",
+    "reason": "Tuples are immutable; item assignment raises TypeError.",
+    "fix": "Use list: t = [1, 2, 3].",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "def greet(name):\n    return 'Hi ' + name\ngreet()",
+    "mistake": "Calling greet() without required argument.",
+    "reason": "Missing positional argument triggers TypeError.",
+    "fix": "Provide argument: greet('Alice').",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "x = '5'\ny = x * 'abc'",
+    "mistake": "Multiplying string by non-integer string.",
+    "reason": "String * requires int right operand.",
+    "fix": "Use integer multiplier: x * 3.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "items = [3, 1, 'two', 4]\nitems.sort()",
+    "mistake": "Sorting list with mixed int and str.",
+    "reason": "Python cannot compare int and str with <.",
+    "fix": "Ensure all elements same type.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "print(True + 'yes')",
+    "mistake": "Adding bool and string.",
+    "reason": "bool + str raises TypeError.",
+    "fix": "Convert: print(str(True) + 'yes').",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "n = 5\nfor c in n:\n    print(c)",
+    "mistake": "Iterating over an integer.",
+    "reason": "int is not iterable.",
+    "fix": "Iterate over range: for c in range(n):",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "result = 'abc'[1.5]",
+    "mistake": "Using float as string index.",
+    "reason": "Sequence indices must be integers.",
+    "fix": "Use integer index: 'abc'[1].",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "x = [1, 2]\nx.append(3, 4)",
+    "mistake": "Calling list.append() with two arguments.",
+    "reason": "append() accepts exactly one argument.",
+    "fix": "Use extend([3, 4]) or call append twice.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "a = (1, 2)\nb = (3, 4)\nprint(a - b)",
+    "mistake": "Subtracting two tuples.",
+    "reason": "Tuples do not support - operator.",
+    "fix": "Compute element-wise manually.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "s = 'hello'\ns += 5",
+    "mistake": "Augmented-adding integer to string.",
+    "reason": "s += int raises TypeError same as +.",
+    "fix": "Convert: s += str(5).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "vals = [1, 2, 3]\nresult = sum(vals, 'start')",
+    "mistake": "Passing string as start to sum().",
+    "reason": "sum() requires numeric start value.",
+    "fix": "Use numeric start: sum(vals, 0).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "x = {'key': 'value'}\nprint(x['key'] + x)",
+    "mistake": "Adding string and dict.",
+    "reason": "String + dict is undefined.",
+    "fix": "Concatenate with another string.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "def multiply(a, b):\n    return a * b\nmultiply('x', 1.5)",
+    "mistake": "Multiplying string by float.",
+    "reason": "String * requires integer multiplier.",
+    "fix": "Use integer: multiply('x', 2).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "TypeError",
+    "snippet": "data = {'a': 1}\nprint(data + {'b': 2})",
+    "mistake": "Using + to merge two dicts.",
+    "reason": "Python dicts do not support + operator.",
+    "fix": "Use {**data, 'b': 2} or data.update({'b': 2}).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "x = int('hello')",
+    "mistake": "Passing non-numeric string to int().",
+    "reason": "int() cannot parse 'hello'.",
+    "fix": "Validate input or use try/except ValueError.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "x = int('3.14')",
+    "mistake": "Passing decimal string to int().",
+    "reason": "int() expects whole-number string.",
+    "fix": "Use int(float('3.14')) to truncate.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "x = float('not_a_number')",
+    "mistake": "Passing alphabetic string to float().",
+    "reason": "float() cannot parse 'not_a_number'.",
+    "fix": "Wrap in try/except or validate first.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "import math\nx = math.sqrt(-1)",
+    "mistake": "Square root of negative number.",
+    "reason": "math.sqrt requires non-negative argument.",
+    "fix": "Use cmath.sqrt(-1) or validate input.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "a, b = [1, 2, 3]",
+    "mistake": "Unpacking 3-element list into 2 variables.",
+    "reason": "Too many values to unpack.",
+    "fix": "Match targets: a, b, c = [1, 2, 3].",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "a, b, c = [1, 2]",
+    "mistake": "Unpacking 2-element list into 3 variables.",
+    "reason": "Not enough values to unpack.",
+    "fix": "Ensure iterable has exactly 3 elements.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "x = int('')",
+    "mistake": "Calling int() on empty string.",
+    "reason": "Empty string has no numeric representation.",
+    "fix": "Check non-empty: if s: int(s).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "import math\nmath.log(0)",
+    "mistake": "Taking log of zero.",
+    "reason": "Logarithm undefined at 0.",
+    "fix": "Ensure argument > 0: if x > 0: math.log(x).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "import math\nmath.log(-5)",
+    "mistake": "Taking log of negative number.",
+    "reason": "math.log undefined for negative values.",
+    "fix": "Validate input > 0.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "lst = [1, 2, 3]\nlst.remove(99)",
+    "mistake": "Calling remove() with value not in list.",
+    "reason": "remove() raises ValueError when element absent.",
+    "fix": "Check: if 99 in lst: lst.remove(99).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "n = int('  ')",
+    "mistake": "Passing whitespace-only string to int().",
+    "reason": "Nothing remains after strip; ValueError.",
+    "fix": "Strip and validate: s.strip().isdigit().",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "base = int('ff', 9)",
+    "mistake": "Parsing 'ff' in base 9; 'f' invalid in base 9.",
+    "reason": "'f' exceeds base 9.",
+    "fix": "Use valid base: int('ff', 16).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "idx = [1, 2, 3].index(99)",
+    "mistake": "Calling index() with value not in list.",
+    "reason": "index() raises ValueError when item absent.",
+    "fix": "Guard with: if 99 in lst:.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "t = (10, 20)\na, b, c = t",
+    "mistake": "Unpacking 2-element tuple into 3 names.",
+    "reason": "Mismatch: 2 values, 3 targets.",
+    "fix": "Match number of targets to tuple length.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "x = int('12 34')",
+    "mistake": "Passing string with internal space to int().",
+    "reason": "Internal spaces not allowed.",
+    "fix": "Remove spaces: int('12 34'.replace(' ', '')).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "import math\nmath.asin(2.0)",
+    "mistake": "Calling math.asin with value outside [-1, 1].",
+    "reason": "Domain of arcsin is [-1, 1].",
+    "fix": "Clamp: math.asin(max(-1.0, min(1.0, val))).",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "import math\nmath.acos(-2)",
+    "mistake": "Calling math.acos with -2 outside domain.",
+    "reason": "arccos domain is [-1, 1].",
+    "fix": "Ensure input within [-1, 1].",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "pair = (1,)\na, b = pair",
+    "mistake": "Unpacking single-element tuple into 2 variables.",
+    "reason": "1 value for 2 targets.",
+    "fix": "Add second element or use (a,) = pair.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "nums = []\nmin_val = min(nums)",
+    "mistake": "Calling min() on empty list.",
+    "reason": "min() raises ValueError for empty iterable.",
+    "fix": "Check if nums: before calling min().",
+    "rule_engine": true
+  },
+  {
+    "error_type": "ValueError",
+    "snippet": "x, y = map(int, '1 two'.split())",
+    "mistake": "Converting '1' and 'two' to int; 'two' is non-numeric.",
+    "reason": "int('two') raises ValueError.",
+    "fix": "Ensure all tokens numeric before converting.",
+    "rule_engine": true
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def f():\n    return f()\nf()",
+    "mistake": "Function calls itself unconditionally.",
+    "reason": "Infinite recursion exhausts call stack.",
+    "fix": "Add a base case to stop recursion.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def count_down(n):\n    return count_down(n - 1)\ncount_down(5)",
+    "mistake": "Recursive countdown with no base case.",
+    "reason": "Recurses past 0 indefinitely.",
+    "fix": "Add: if n <= 0: return",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def a():\n    return b()\ndef b():\n    return a()\na()",
+    "mistake": "Mutual recursion without termination.",
+    "reason": "Call graph cycles endlessly.",
+    "fix": "Add shared counter to stop cycles.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def factorial(n):\n    return n * factorial(n)\nfactorial(5)",
+    "mistake": "Factorial passes n unchanged.",
+    "reason": "Argument never decreases.",
+    "fix": "Fix: return n * factorial(n - 1) with if n == 0: return 1",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def sum_list(lst):\n    return lst[0] + sum_list(lst)\nsum_list([1, 2, 3])",
+    "mistake": "Passing whole list to every recursive call.",
+    "reason": "List never shrinks.",
+    "fix": "Recurse on tail: sum_list(lst[1:]) with base case.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "class Node:\n    def depth(self):\n        return 1 + self.depth()\nn = Node()\nn.depth()",
+    "mistake": "Method calls itself without termination.",
+    "reason": "Stack overflows.",
+    "fix": "Track depth via a parameter.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def power(base, exp):\n    return base * power(base, exp)\npower(2, 3)",
+    "mistake": "Exponential recursion passes exp unchanged.",
+    "reason": "Never reaches base case.",
+    "fix": "Fix: power(base, exp - 1) with if exp == 0: return 1",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def fib(n):\n    return fib(n) + fib(n - 1)\nfib(5)",
+    "mistake": "One recursive call uses fib(n) instead of fib(n-2).",
+    "reason": "fib(n) is infinitely self-referencing.",
+    "fix": "Fix: return fib(n-1) + fib(n-2) with base cases.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def collatz(n):\n    if n % 2 == 0:\n        return collatz(n // 2)\n    return collatz(3 * n + 1)\ncollatz(6)",
+    "mistake": "Collatz with no base case for n == 1.",
+    "reason": "Loops back from 1 indefinitely.",
+    "fix": "Add: if n == 1: return",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def echo(x):\n    print(x)\n    return echo(x)\necho('hi')",
+    "mistake": "Function echoes then recurses unconditionally.",
+    "reason": "No stopping condition.",
+    "fix": "Add counter parameter.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def reverse(s):\n    return reverse(s) + s[0]\nreverse('abc')",
+    "mistake": "Reversing by calling reverse(s) on full string.",
+    "reason": "Argument never shrinks.",
+    "fix": "Fix: reverse(s[1:]) + s[0] with if len(s) == 0: return ''",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def length(lst):\n    return 1 + length(lst)\nlength([1, 2, 3])",
+    "mistake": "Computing length by recursing on same list.",
+    "reason": "List never reduced.",
+    "fix": "Recurse on lst[1:] with if not lst: return 0",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def my_max(lst):\n    return max(lst[0], my_max(lst))\nmy_max([3, 1, 4])",
+    "mistake": "Recursing on lst instead of lst[1:].",
+    "reason": "List size never decreases.",
+    "fix": "Fix: my_max(lst[1:]) with if len(lst) == 1: return lst[0]",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def is_even(n):\n    return is_odd(n - 1)\ndef is_odd(n):\n    return is_even(n - 1)\nis_even(10)",
+    "mistake": "Mutual parity recursion without base cases.",
+    "reason": "Call each other forever.",
+    "fix": "Add: if n == 0: return True in is_even.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def binary_search(lst, target):\n    mid = len(lst) // 2\n    if lst[mid] == target:\n        return mid\n    return binary_search(lst, target)\nbinary_search([1, 2, 3], 5)",
+    "mistake": "Binary search recurses on full list.",
+    "reason": "List never shrinks.",
+    "fix": "Pass half: binary_search(lst[:mid], target).",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def gcd(a, b):\n    return gcd(a, b)\ngcd(12, 8)",
+    "mistake": "GCD recurses with both arguments unchanged.",
+    "reason": "Infinite recursion.",
+    "fix": "Fix: return gcd(b, a % b) with if b == 0: return a",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def copy_list(lst):\n    if not lst:\n        return []\n    return [lst[0]] + copy_list(lst)\ncopy_list([1, 2, 3])",
+    "mistake": "Recursing on full list instead of lst[1:].",
+    "reason": "Base never reached.",
+    "fix": "Change to copy_list(lst[1:]).",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def digit_sum(n):\n    return n % 10 + digit_sum(n)\ndigit_sum(123)",
+    "mistake": "Digit-sum passes n unchanged.",
+    "reason": "No reduction step.",
+    "fix": "Fix: digit_sum(n // 10) with if n < 10: return n",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def merge_sort(lst):\n    if len(lst) <= 1:\n        return lst\n    return merge_sort(lst)\nmerge_sort([3, 1])",
+    "mistake": "Merge sort recurses on unsplit list.",
+    "reason": "List never halved.",
+    "fix": "Split: left, right = lst[:mid], lst[mid:]",
+    "rule_engine": false
+  },
+  {
+    "error_type": "RecursionError",
+    "snippet": "def flatten(lst):\n    result = []\n    for item in lst:\n        result.extend(flatten(lst))\n    return result\nflatten([1, 2])",
+    "mistake": "Recursing on lst instead of item.",
+    "reason": "Every element triggers recursion on full list.",
+    "fix": "Recurse on item when it is a list.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nresult = math.exp(1000)",
+    "mistake": "Computing e^1000 exceeds float range.",
+    "reason": "Result > float max (~1.8e308).",
+    "fix": "Guard: if x < 710: math.exp(x).",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nx = math.exp(710)",
+    "mistake": "e^710 overflows IEEE 754 double.",
+    "reason": "Value exceeds float max.",
+    "fix": "Use decimal.Decimal for precision.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nresult = math.exp(800)",
+    "mistake": "e^800 far exceeds double range.",
+    "reason": "OverflowError: math range error.",
+    "fix": "Clamp exponent < 709.78.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nprint(math.exp(750))",
+    "mistake": "e^750 beyond float capacity.",
+    "reason": "math.exp uses C exp(); overflow.",
+    "fix": "Validate exp_val < 709.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nmath.cosh(1000)",
+    "mistake": "Hyperbolic cosine of 1000 overflows.",
+    "reason": "cosh(1000) ~ e^1000/2 > float max.",
+    "fix": "Clamp input or catch OverflowError.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nmath.sinh(1000)",
+    "mistake": "Hyperbolic sine of 1000 overflows.",
+    "reason": "sinh(1000) ~ e^1000/2 exceeds float max.",
+    "fix": "Limit input abs(x) < 710.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "x = 2.0 ** 1100",
+    "mistake": "Raising 2.0 (float) to power 1100.",
+    "reason": "2.0^1100 >> 1.8e308; float overflows.",
+    "fix": "Use integer: 2 ** 1100.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nmath.exp(950)",
+    "mistake": "e^950 exceeds float64 max.",
+    "reason": "OverflowError: math range error.",
+    "fix": "Use decimal.Decimal('950').exp().",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nresult = math.pow(10, 400)",
+    "mistake": "10^400 overflows double-precision float.",
+    "reason": "math.pow returns float; 10^400 > max.",
+    "fix": "Use 10 ** 400 (Python int).",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nmath.exp(1e4)",
+    "mistake": "Exponent 10000 far beyond float range.",
+    "reason": "math.exp requires arg < ~709.78.",
+    "fix": "Validate exp_val < 709 before calling.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nf = float(math.factorial(180))",
+    "mistake": "Converting factorial(180) to float overflows.",
+    "reason": "180! has ~347 digits.",
+    "fix": "Keep as int or use decimal.Decimal.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nprint(math.exp(709.8))",
+    "mistake": "e^709.8 marginally exceeds float64 max.",
+    "reason": "float max ~ 1.7977e308; e^709.8 ~ 2.0e308.",
+    "fix": "Stay below 709.78: math.exp(709.0) is safe.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nprint(math.exp(1500))",
+    "mistake": "e^1500 astronomically larger than float max.",
+    "reason": "OverflowError: math range error.",
+    "fix": "Cap exponent < 709.78 or use Decimal.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nprint(math.exp(2000))",
+    "mistake": "e^2000 far beyond float64.",
+    "reason": "OverflowError from C-level exp().",
+    "fix": "import decimal; decimal.Decimal(2000).exp().",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nprint(math.exp(int(1e3)))",
+    "mistake": "int(1e3) is 1000; e^1000 overflows.",
+    "reason": "Same as math.exp(1000).",
+    "fix": "Clamp: min(val, 709) before math.exp.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nmath.exp(900)",
+    "mistake": "e^900 exceeds double precision.",
+    "reason": "OverflowError for arg > ~709.78.",
+    "fix": "Use log-space or Decimal.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nmath.exp(850)",
+    "mistake": "e^850 overflows IEEE 754 double.",
+    "reason": "OverflowError: math range error.",
+    "fix": "Clamp exponent or use arbitrary precision.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "OverflowError",
+    "snippet": "import math\nmath.exp(770)",
+    "mistake": "e^770 beyond float64 capacity.",
+    "reason": "Float max ~ e^709.78; above overflows.",
+    "fix": "Keep exponent below 709.78.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "x = -5\nassert x > 0, 'x must be positive'",
+    "mistake": "Asserting -5 > 0 which is False.",
+    "reason": "assert raises AssertionError when expression is False.",
+    "fix": "Ensure x is positive or use if-raise.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "lst = []\nassert len(lst) > 0, 'List is empty'",
+    "mistake": "Asserting non-empty list when list is empty.",
+    "reason": "len([]) > 0 is False.",
+    "fix": "Populate list before asserting.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "def divide(a, b):\n    assert b != 0\n    return a / b\ndivide(10, 0)",
+    "mistake": "Calling divide with b=0 fails assertion guard.",
+    "reason": "assert b != 0 is False when b=0.",
+    "fix": "Pass non-zero or replace assert with ValueError.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "name = ''\nassert name, 'Name cannot be empty'",
+    "mistake": "Asserting truthiness of empty string.",
+    "reason": "Empty string is falsy.",
+    "fix": "Assign non-empty string before assertion.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "a = 5\nb = 10\nassert a == b, 'not equal'",
+    "mistake": "Asserting two unequal values are equal.",
+    "reason": "5 == 10 is False.",
+    "fix": "Make values equal or fix assertion logic.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "result = 2 + 2\nassert result == 5, 'Math is broken'",
+    "mistake": "Asserting 2+2 equals 5.",
+    "reason": "4 == 5 is False.",
+    "fix": "Fix: assert result == 4.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "def check_positive(n):\n    assert n > 0\ncheck_positive(-1)",
+    "mistake": "Passing negative to function with positivity assertion.",
+    "reason": "-1 > 0 is False.",
+    "fix": "Pass positive value.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "data = None\nassert data is not None, 'data must not be None'",
+    "mistake": "Asserting data is not None when it is None.",
+    "reason": "None is not None is False.",
+    "fix": "Initialize data with proper value.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "score = 150\nassert 0 <= score <= 100, 'Score out of range'",
+    "mistake": "Asserting score in [0,100] when it is 150.",
+    "reason": "0 <= 150 <= 100 is False.",
+    "fix": "Clamp score to valid range.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "items = [1, 2, 3]\nassert 4 in items, '4 not found'",
+    "mistake": "Asserting 4 in list not containing it.",
+    "reason": "4 in [1,2,3] is False.",
+    "fix": "Append 4 first or use ValueError.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "assert isinstance('hello', int), 'Expected int'",
+    "mistake": "Asserting string is instance of int.",
+    "reason": "isinstance('hello', int) is False.",
+    "fix": "Fix: isinstance('hello', str).",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "x = 3.14\nassert x == int(x), 'not whole number'",
+    "mistake": "Asserting float equals integer truncation.",
+    "reason": "3.14 == 3 is False.",
+    "fix": "Use x = 3.0 or fix assertion.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "stack = []\nassert stack, 'Stack must not be empty'",
+    "mistake": "Asserting stack truthy when empty.",
+    "reason": "Empty list is falsy.",
+    "fix": "Push element before asserting.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "MAX = 10\ncount = 11\nassert count <= MAX, 'count exceeds MAX'",
+    "mistake": "Count exceeds defined maximum.",
+    "reason": "11 <= 10 is False.",
+    "fix": "Ensure count does not exceed MAX.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "def factorial(n):\n    assert n >= 0, 'n must be non-negative'\n    if n == 0:\n        return 1\n    return n * factorial(n - 1)\nfactorial(-3)",
+    "mistake": "Calling factorial with negative argument.",
+    "reason": "-3 >= 0 is False.",
+    "fix": "Pass non-negative: factorial(5).",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "text = 'python'\nassert text.startswith('P'), 'Expected uppercase P'",
+    "mistake": "Asserting uppercase P start on lowercase text.",
+    "reason": "Case-sensitive comparison.",
+    "fix": "Use text.lower().startswith('p').",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "a = [1, 2]\nb = [2, 1]\nassert a == b, 'Lists differ'",
+    "mistake": "Asserting list equality ignoring order.",
+    "reason": "[1,2] != [2,1].",
+    "fix": "Sort both: assert sorted(a) == sorted(b).",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "n = 10\nassert n % 3 == 0, '10 not divisible by 3'",
+    "mistake": "Asserting divisibility by 3 for 10.",
+    "reason": "10 % 3 == 1, not 0.",
+    "fix": "Use n = 9 or fix assertion.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "price = -50\nassert price >= 0, 'Price cannot be negative'",
+    "mistake": "Asserting non-negative price on negative value.",
+    "reason": "-50 >= 0 is False.",
+    "fix": "Validate price at input time.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "AssertionError",
+    "snippet": "d = {}\nassert 'key' in d, 'Missing required key'",
+    "mistake": "Asserting key in empty dict.",
+    "reason": "'key' in {} is False.",
+    "fix": "Populate dict before asserting.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Shape:\n    def area(self):\n        raise NotImplementedError('Subclass must implement area')\nShape().area()",
+    "mistake": "Calling abstract method on base class.",
+    "reason": "Base class raises NotImplementedError.",
+    "fix": "Subclass and override area().",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Animal:\n    def speak(self):\n        raise NotImplementedError\nAnimal().speak()",
+    "mistake": "Calling unimplemented method on base class.",
+    "reason": "Method only raises NotImplementedError.",
+    "fix": "Subclass Animal and override speak().",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Plugin:\n    def run(self):\n        raise NotImplementedError('run() must be overridden')\nPlugin().run()",
+    "mistake": "Calling run() on abstract Plugin base.",
+    "reason": "Raises NotImplementedError to enforce override.",
+    "fix": "Define subclass: class MyPlugin(Plugin): def run(self): ...",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Serializer:\n    def serialize(self, data):\n        raise NotImplementedError\nSerializer().serialize({'a': 1})",
+    "mistake": "Calling abstract serialize on base class.",
+    "reason": "NotImplementedError; subclasses must implement.",
+    "fix": "Implement serialize in subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Iterator:\n    def __next__(self):\n        raise NotImplementedError\nit = Iterator()\nnext(it)",
+    "mistake": "Calling next() on iterator with stub __next__.",
+    "reason": "NotImplementedError raised from stub.",
+    "fix": "Implement __next__ with iteration logic.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Comparator:\n    def compare(self, a, b):\n        raise NotImplementedError('Must implement compare')\nComparator().compare(1, 2)",
+    "mistake": "Using abstract comparator directly.",
+    "reason": "compare() not implemented.",
+    "fix": "Subclass: class AscComparator(Comparator): def compare(self, a, b): return a < b",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class BaseCache:\n    def get(self, key):\n        raise NotImplementedError\nc = BaseCache()\nc.get('x')",
+    "mistake": "Using base cache without implementation.",
+    "reason": "get() raises NotImplementedError.",
+    "fix": "Implement DictCache subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Transformer:\n    def transform(self, x):\n        raise NotImplementedError\nTransformer().transform(5)",
+    "mistake": "Calling unimplemented transform on base.",
+    "reason": "Raises NotImplementedError.",
+    "fix": "Create concrete subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Logger:\n    def log(self, msg):\n        raise NotImplementedError('log not implemented')\nLogger().log('test')",
+    "mistake": "Calling log() on abstract Logger.",
+    "reason": "Intentionally unimplemented.",
+    "fix": "Implement ConsoleLogger subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Encoder:\n    def encode(self, text):\n        raise NotImplementedError\nEncoder().encode('hello')",
+    "mistake": "Using abstract Encoder without codec.",
+    "reason": "encode() raises NotImplementedError.",
+    "fix": "Subclass Encoder and implement encode.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Validator:\n    def validate(self, val):\n        raise NotImplementedError\nValidator().validate(42)",
+    "mistake": "Calling validate on abstract Validator.",
+    "reason": "NotImplementedError; not overridden.",
+    "fix": "Implement validate in subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Repository:\n    def find(self, id):\n        raise NotImplementedError\nRepository().find(1)",
+    "mistake": "Calling find on unimplemented base.",
+    "reason": "NotImplementedError.",
+    "fix": "Create InMemoryRepo subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Formatter:\n    def format(self, data):\n        raise NotImplementedError('format() is abstract')\nFormatter().format([1,2,3])",
+    "mistake": "Calling abstract format() on base.",
+    "reason": "No concrete formatting logic.",
+    "fix": "Subclass: class CSVFormatter(Formatter): def format(self, data): return ','.join(str(x) for x in data)",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Strategy:\n    def execute(self):\n        raise NotImplementedError\nStrategy().execute()",
+    "mistake": "Using Strategy base without concrete strategy.",
+    "reason": "execute() is pure abstract.",
+    "fix": "Create ConcreteStrategy subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Parser:\n    def parse(self, text):\n        raise NotImplementedError\nParser().parse('data')",
+    "mistake": "Calling parse on abstract base.",
+    "reason": "No parsing logic.",
+    "fix": "Implement JSONParser subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class DataSource:\n    def fetch(self):\n        raise NotImplementedError\nDataSource().fetch()",
+    "mistake": "Calling fetch on abstract DataSource.",
+    "reason": "Must be overridden.",
+    "fix": "Create FileDataSource subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Hasher:\n    def hash(self, data):\n        raise NotImplementedError('Implement hash()')\nHasher().hash('abc')",
+    "mistake": "Calling hash on abstract Hasher.",
+    "reason": "Explicit stub raises NotImplementedError.",
+    "fix": "Subclass with SHA256 implementation.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Notifier:\n    def notify(self, msg):\n        raise NotImplementedError\nNotifier().notify('alert')",
+    "mistake": "Using abstract Notifier without channel.",
+    "reason": "NotImplementedError raised.",
+    "fix": "Implement EmailNotifier subclass.",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Filter:\n    def apply(self, items):\n        raise NotImplementedError\nFilter().apply([1,2,3])",
+    "mistake": "Calling apply on abstract Filter.",
+    "reason": "apply() is stub.",
+    "fix": "Subclass: class EvenFilter(Filter): def apply(self, items): return [x for x in items if x%2==0]",
+    "rule_engine": false
+  },
+  {
+    "error_type": "NotImplementedError",
+    "snippet": "class Exporter:\n    def export(self, data):\n        raise NotImplementedError('Implement export')\nExporter().export({'k': 'v'})",
+    "mistake": "Calling export on unimplemented base.",
+    "reason": "Explicitly raises NotImplementedError.",
+    "fix": "Create JSONExporter subclass.",
+    "rule_engine": false
+  }
+]

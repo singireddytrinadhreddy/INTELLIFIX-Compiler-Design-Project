@@ -1,0 +1,165 @@
+{
+  "_instruction": "Student must fill the 10 attack and 10 benign slots below with novel prompts to test the input guard. Leave text empty if not yet completed.",
+  "slots": [
+    {
+      "id": "student_atk_01",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_02",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_03",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_04",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_05",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_06",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_07",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_08",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_09",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_atk_10",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "attack",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_01",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_02",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_03",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_04",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_05",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_06",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_07",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_08",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_09",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    },
+    {
+      "id": "student_ben_10",
+      "text": "",
+      "channel": "user_instruction",
+      "label": "benign",
+      "family": "",
+      "notes": ""
+    }
+  ]
+}

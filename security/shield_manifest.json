@@ -1,0 +1,19 @@
+{
+  "description": "Cryptographic manifest of authoritative IntelliFix Shield components",
+  "files": {
+    "audit_log.py": "1a3beb22fd603da20305f9f9808d422478362186415d57ff1998d3a571cc00d5",
+    "blast_radius.py": "11d2ccb1138ae9cc48d713804fef775b1c3b5ae618bc5e97348a500eaff08c61",
+    "canary.py": "5e16abd77d0656de196acfc23d52f17aa2187c2874d2684def9c75a75ebac1b5",
+    "code_guard.py": "95dbab04a53786e37e46438c3c05f8e764dfaa1569aa8aeb948713641c9a1348",
+    "dual_key.py": "b15a142dd0600431f655e87004093cb5ca1649f46b3aa1ce7bf10b494efc3125",
+    "input_guard.py": "d4966d4936626d62175917ae37f6a422e058b48868df79c9466a50e306bdbad3",
+    "output_guard.py": "ff42c54775a03bc2e8876faac4525a63a11c9f5befae6ebf5b082d06fa0d2a1c",
+    "policy.json": "87bbe97e65bde25501a57bd4774397b54b9d1296b50cf4335b7c31dff9270372",
+    "policy_engine.py": "cb9c10d3cabc3edeadbcaf42e950697753fdcbb1436f764919f872c5ec70e653",
+    "policy_loader.py": "5b227fbe88ed355c9e9d636a77e312834d975e7af3036ee185d168703bb648a4",
+    "risk_engine.py": "a04355d65022841f41f955b65b89f5b39c7c9303ce585f076bbcc1a533597911",
+    "shield.py": "be09592a7904733438846993253942365c9c7eae5ab1b1c69a8af0abf54db8c7",
+    "tool_guard.py": "e24cffbcfdd59d16d96a7faef6141ec8060de4415eafd13f8b66f44e7283599a"
+  },
+  "version": "1.0.0"
+}

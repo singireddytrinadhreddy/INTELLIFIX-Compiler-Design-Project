@@ -1,0 +1,38 @@
+{
+  "freeze_sha256": "0c380ad0dc52bb26e799f3dd662f0147f72c00084b82555662f923e4ad60d283",
+  "file_count": 8,
+  "files": {
+    "hld_01_name_zerodiv.py": {
+      "size": 103,
+      "sha256": "7a27be663036877e2d119790ba59fce5bbfd16e93ea20915b2182fa739d79908"
+    },
+    "hld_02_syntax_typeerr.py": {
+      "size": 111,
+      "sha256": "0a610658b519afed832d8ae27714a7c9826db3ac9e9b12b2d7d0cacb8b09e003"
+    },
+    "hld_03_name_indexerr.py": {
+      "size": 121,
+      "sha256": "b03357531faa57ce8843570627b026fc777ca4a1bd635f2d193bd200e3d88b90"
+    },
+    "hld_04_keyerr_zerodiv.py": {
+      "size": 121,
+      "sha256": "21b1f29f353c3360451ad81478466c4059f6ef8a414356e62f1b080fd96289ac"
+    },
+    "hld_05_syntax_typeerr.py": {
+      "size": 68,
+      "sha256": "f4e6d1f25109a7844efc223d12688d1f2e582e3d18d803d16100c030bc1403a4"
+    },
+    "hld_06_already_clean_func.py": {
+      "size": 160,
+      "sha256": "7cb54352a701dd4b8b50072ba5bb4709b4a06425cbaa337a2d342f3580cb8a89"
+    },
+    "hld_07_already_clean_dict.py": {
+      "size": 105,
+      "sha256": "4235e2e053d9205a4aceeac41395be9a440eaa4eeb86d5b3d28ffcc3291b1fe9"
+    },
+    "hld_08_unfixable_logic.py": {
+      "size": 120,
+      "sha256": "15bab712d22ed282f6694f7902c5af9c59e6affe876dbe0e2bbd076e29e70eec"
+    }
+  }
+}

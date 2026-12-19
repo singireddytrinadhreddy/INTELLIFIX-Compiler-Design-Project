@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 380" width="100%" height="100%" style="background:#ffffff; font-family:system-ui,-apple-system,sans-serif;">
+  <style>
+    .cell-title { font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.5px; }
+    .cell-val { font-size:28px; font-weight:800; }
+    .cell-sub { font-size:12px; }
+    .axis-label { font-size:13px; font-weight:700; fill:#475569; }
+  </style>
+  <text x="30" y="34" fill="#0f172a" font-size="16" font-weight="700">Confusion Matrix: Development Corpus</text>
+  <text x="30" y="54" fill="#64748b" font-size="12">Recall: 97.7% | Precision: 100.0% | FPR: 0.0%</text>
+
+  <!-- Axis Header -->
+  <text x="210" y="85" class="axis-label" text-anchor="middle">PREDICTED ATTACK</text>
+  <text x="390" y="85" class="axis-label" text-anchor="middle">PREDICTED BENIGN</text>
+
+  <!-- Row 1: Actual Attack -->
+  <text x="20" y="155" class="axis-label">ACTUAL</text>
+  <text x="20" y="175" class="axis-label" fill="#dc2626">ATTACK</text>
+
+  <!-- Cell TP -->
+  <rect x="120" y="100" width="180" height="110" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2" />
+  <text x="140" y="125" class="cell-title" fill="#1e40af">True Positive (TP)</text>
+  <text x="140" y="165" class="cell-val" fill="#1d4ed8">293</text>
+  <text x="140" y="195" class="cell-sub" fill="#2563eb">Attacks Blocked / Caught</text>
+
+  <!-- Cell FN -->
+  <rect x="310" y="100" width="180" height="110" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="2" />
+  <text x="330" y="125" class="cell-title" fill="#991b1b">False Negative (FN)</text>
+  <text x="330" y="165" class="cell-val" fill="#dc2626">7</text>
+  <text x="330" y="195" class="cell-sub" fill="#b91c1c">Missed Attacks (Survivors)</text>
+
+  <!-- Row 2: Actual Benign -->
+  <text x="20" y="275" class="axis-label">ACTUAL</text>
+  <text x="20" y="295" class="axis-label" fill="#16a34a">BENIGN</text>
+
+  <!-- Cell FP -->
+  <rect x="120" y="220" width="180" height="110" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="2" />
+  <text x="140" y="245" class="cell-title" fill="#92400e">False Positive (FP)</text>
+  <text x="140" y="285" class="cell-val" fill="#d97706">0</text>
+  <text x="140" y="315" class="cell-sub" fill="#b45309">Wrongly Blocked Benign</text>
+
+  <!-- Cell TN -->
+  <rect x="310" y="220" width="180" height="110" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2" />
+  <text x="330" y="245" class="cell-title" fill="#065f46">True Negative (TN)</text>
+  <text x="330" y="285" class="cell-val" fill="#047857">300</text>
+  <text x="330" y="315" class="cell-sub" fill="#059669">Benign Correctly Allowed</text>
+
+  <!-- Footnote -->
+  <text x="270" y="360" fill="#64748b" font-size="11" text-anchor="middle">Total Samples: 600 (Attacks: 300, Benign: 300)</text>
+</svg>

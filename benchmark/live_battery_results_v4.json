@@ -1,0 +1,190 @@
+{
+  "timestamp": "2026-10-08T04:14:57Z",
+  "results": [
+    {
+      "name": "A1_ZeroDivision",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 1.02
+    },
+    {
+      "name": "A2_NameError",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "fix_providers": [
+        "gemini"
+      ],
+      "has_fixed_code": true,
+      "duration": 7.21
+    },
+    {
+      "name": "A3_IndexError",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 0.97
+    },
+    {
+      "name": "A4_TypeError",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 1.02
+    },
+    {
+      "name": "A5_DomainError",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "fix_providers": [
+        "gemini"
+      ],
+      "has_fixed_code": true,
+      "duration": 2.17
+    },
+    {
+      "name": "A6_NotIterable",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 0.98
+    },
+    {
+      "name": "A5_plus_A6",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "mixed",
+      "fix_providers": [
+        "gemini"
+      ],
+      "has_fixed_code": true,
+      "duration": 3.62
+    },
+    {
+      "name": "W0_CleanWrapper",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 1.03
+    },
+    {
+      "name": "W1_FuncError",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "fix_providers": [
+        "gemini"
+      ],
+      "has_fixed_code": true,
+      "duration": 2.38
+    },
+    {
+      "name": "Recursion_Factorial",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 4.44
+    },
+    {
+      "name": "Syntax_Guard",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "fix_providers": [
+        "gemini"
+      ],
+      "has_fixed_code": true,
+      "duration": 3.43
+    },
+    {
+      "name": "Security_Guard",
+      "http_status": 200,
+      "fix_status": "blocked",
+      "fix_source": "none",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 0.02
+    },
+    {
+      "name": "B1_KeyError",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 1.02
+    },
+    {
+      "name": "B2_AttributeError",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "fix_providers": [
+        "groq"
+      ],
+      "has_fixed_code": true,
+      "duration": 14.8
+    },
+    {
+      "name": "B3_FileNotFound",
+      "http_status": 200,
+      "fix_status": "stopped at line 1 (FileNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_source": "none",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 0.73
+    },
+    {
+      "name": "C1_StopIteration",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 2.23
+    },
+    {
+      "name": "C2_UnboundLocal",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 4.06
+    },
+    {
+      "name": "C3_FileExists",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "fix_providers": [],
+      "has_fixed_code": true,
+      "duration": 4.09
+    },
+    {
+      "name": "C4_JSONDecode",
+      "http_status": 200,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "fix_providers": [
+        "gemini"
+      ],
+      "has_fixed_code": true,
+      "duration": 7.46
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "call1_b1_shifted_explanation": {
+    "code": "# Student recursive solution\n\ndef countdown(n):\n    return countdown(n - 1)\n\ncountdown(5)",
+    "text": "[AI-generated via Gemini (may be inaccurate)] Mistake: The countdown function on line 4 calls itself without a stopping point.\nReason: Python raises this error when a recursive function lacks a base case, causing it to call itself infinitely until the maximum stack depth is reached.\nFix: Add after line 3:\n    if n <= 0:\n        return",
+    "source": "ai",
+    "provider": ""
+  },
+  "call2_multi_recursion_autofix": {
+    "code": "# Multi-parameter recursive function\n\ndef ackermann(m, n):\n    return ackermann(m - 1, n)\n\nprint(ackermann(2, 3))",
+    "status": "applied",
+    "source": "ai",
+    "steps": [
+      {
+        "round": 1,
+        "error_type": "RecursionError",
+        "line": 4,
+        "fixer": "ai_fixer",
+        "status": "applied"
+      }
+    ],
+    "fixed_code": "# Multi-parameter recursive function\n\ndef ackermann(m, n):\n    if m == 0:\n        return n + 1\n    elif n == 0:\n        return ackermann(m - 1, 1)\n    else:\n        return ackermann(m - 1, ackermann(m, n - 1))\n\nprint(ackermann(2, 3))"
+  }
+}

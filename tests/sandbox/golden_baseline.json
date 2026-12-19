@@ -1,0 +1,221 @@
+{
+  "sample_files": {
+    "test1.py": {
+      "error_type": "ZeroDivisionError",
+      "error_message": "division by zero",
+      "line_number": 43,
+      "stdout": "Running main...\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpyfrliyzn\\error_extract_47040_1791475276512424.py\", line 51, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpyfrliyzn\\error_extract_47040_1791475276512424.py\", line 43, in main\n    x = 10 / 0 # ERROR: division by zero\n        ~~~^~~\nZeroDivisionError: division by zero\n"
+    },
+    "test2.py": {
+      "error_type": "SyntaxError",
+      "error_message": "expected ':' (<string>, line 79)",
+      "line_number": 79,
+      "stdout": "",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"c:\\Users\\lsrin\\OneDrive\\Documents\\NITW\\SEM_3\\Automata\\TOC_PROJECT\\error_extractor.py\", line 50, in extract_error\n    compile(code, '<string>', 'exec')\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 79\n    if True # ERROR: missing colon\n            ^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: expected ':'\n"
+    },
+    "test3.py": {
+      "error_type": "NameError",
+      "error_message": "name 'undefined_var' is not defined",
+      "line_number": 103,
+      "stdout": "Running main...\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpbg3z4p6q\\error_extract_47040_1791475276673172.py\", line 111, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpbg3z4p6q\\error_extract_47040_1791475276673172.py\", line 103, in main\n    print(undefined_var) # ERROR: undefined variable\n          ^^^^^^^^^^^^^\nNameError: name 'undefined_var' is not defined\n"
+    },
+    "test4.py": {
+      "error_type": "IndexError",
+      "error_message": "list index out of range",
+      "line_number": 140,
+      "stdout": "Running main...\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpinmheeet\\error_extract_47040_1791475276836236.py\", line 151, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpinmheeet\\error_extract_47040_1791475276836236.py\", line 140, in main\n    print(lst[10]) # ERROR: index out of bounds\n          ~~~^^^^\nIndexError: list index out of range\n"
+    },
+    "test5.py": {
+      "error_type": "ValueError",
+      "error_message": "invalid literal for int() with base 10: 'invalid_number_string'",
+      "line_number": 18,
+      "stdout": "Running main...\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmp245f__39\\error_extract_47040_1791475277003671.py\", line 21, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmp245f__39\\error_extract_47040_1791475277003671.py\", line 18, in main\n    val = int(\"invalid_number_string\") # ERROR: value error\nValueError: invalid literal for int() with base 10: 'invalid_number_string'\n"
+    },
+    "test6.py": {
+      "error_type": "KeyError",
+      "error_message": "'b'",
+      "line_number": 200,
+      "stdout": "Running main...\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmp7kgzsze1\\error_extract_47040_1791475277168308.py\", line 203, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmp7kgzsze1\\error_extract_47040_1791475277168308.py\", line 200, in main\n    print(d['b']) # ERROR: key error\n          ~^^^^^\nKeyError: 'b'\n"
+    },
+    "test7.py": {
+      "error_type": "TypeError",
+      "error_message": "can only concatenate str (not \"int\") to str",
+      "line_number": 295,
+      "stdout": "Running main...\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpesy1i2ad\\error_extract_47040_1791475277336935.py\", line 301, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpesy1i2ad\\error_extract_47040_1791475277336935.py\", line 295, in main\n    res = 'string' + 5 # ERROR: type error\n          ~~~~~~~~~^~~\nTypeError: can only concatenate str (not \"int\") to str\n"
+    },
+    "test8.py": {
+      "error_type": "ModuleNotFoundError",
+      "error_message": "No module named 'non_existent_module'",
+      "line_number": 391,
+      "stdout": "Running main...\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpgis6bw0_\\error_extract_47040_1791475277502967.py\", line 401, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpgis6bw0_\\error_extract_47040_1791475277502967.py\", line 391, in main\n    import non_existent_module # ERROR: module not found\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'non_existent_module'\n"
+    },
+    "test_case_large.py": {
+      "error_type": "NameError",
+      "error_message": "name 'final_output' is not defined",
+      "line_number": 237,
+      "stdout": "Value: 28 | Time: 2026-10-08 21:31:17.802234\nValue: 76 | Time: 2026-10-08 21:31:17.802251\nValue: 67 | Time: 2026-10-08 21:31:17.802252\nValue: 81 | Time: 2026-10-08 21:31:17.802253\nValue: 59 | Time: 2026-10-08 21:31:17.802254\nEven count: 11\nOdd count: 9\nMax: 100\nMin: 2\nRange: 98\nTotal: 997\nMean: 49.85\nStd Dev: 30.7412995821582\nSorted: [2, 2, 4, 17, 23, 28, 31, 33, 35, 50, 59, 60, 67, 70, 76, 81, 82, 87, 90, 100]\nSearch for 28 found at index 0\nThread sums: [344, 233, 302, 118]\nSquared sample: [784, 5776, 4489, 6561, 3481]\nCubed sample: [21952, 438976, 300763, 531441, 205379]\nFinal Mean: 49.85\n",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpqhz_7yoo\\error_extract_47040_1791475277664350.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmpqhz_7yoo\\error_extract_47040_1791475277664350.py\", line 237, in main\n    print(\"Final Result:\", final_output)\n                           ^^^^^^^^^^^^\nNameError: name 'final_output' is not defined\n"
+    },
+    "test_case_new.py": {
+      "error_type": "ModuleNotFoundError",
+      "error_message": "No module named 'pandas'",
+      "line_number": 6,
+      "stdout": "",
+      "traceback_contains_failing_line": true,
+      "raw_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\lsrin\\AppData\\Local\\Temp\\tmp_6aocdc_\\error_extract_47040_1791475277839864.py\", line 6, in <module>\n    import pandas as pd\nModuleNotFoundError: No module named 'pandas'\n"
+    },
+    "test3_fixed.py": {
+      "error_type": null,
+      "error_message": null,
+      "line_number": null,
+      "stdout": "Running main...\nCorrectly Defined Variable Output!\n",
+      "traceback_contains_failing_line": false,
+      "raw_traceback": ""
+    },
+    "test_case_large_fixed.py": {
+      "error_type": null,
+      "error_message": null,
+      "line_number": null,
+      "stdout": "Value: 37 | Time: 2026-10-08 21:31:18.284337\nValue: 28 | Time: 2026-10-08 21:31:18.284353\nValue: 67 | Time: 2026-10-08 21:31:18.284355\nValue: 38 | Time: 2026-10-08 21:31:18.284356\nValue: 6 | Time: 2026-10-08 21:31:18.284356\nEven count: 13\nOdd count: 7\nMax: 92\nMin: 6\nRange: 86\nTotal: 887\nMean: 44.35\nStd Dev: 26.75121492568141\nSorted: [6, 12, 15, 17, 25, 26, 28, 28, 34, 37, 38, 38, 44, 52, 67, 73, 78, 87, 90, 92]\nSearch for 37 found at index 0\nThread sums: [220, 261, 243, 163]\nSquared sample: [1369, 784, 4489, 1444, 36]\nCubed sample: [50653, 21952, 300763, 54872, 216]\nFinal Mean: 44.35\nFinal Result: [Pipeline Executed Successfully]\n",
+      "traceback_contains_failing_line": false,
+      "raw_traceback": ""
+    }
+  },
+  "benchmark_golden_cases": {
+    "A1": {
+      "error_type": "NameError",
+      "error_message": "name 'mesage' is not defined. Did you mean: 'message'?",
+      "line_number": 2,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "A2": {
+      "error_type": "SyntaxError",
+      "error_message": "expected ':' (<string>, line 1)",
+      "line_number": 1,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "A3": {
+      "error_type": "TypeError",
+      "error_message": "can only concatenate str (not \"int\") to str",
+      "line_number": 1,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "A4": {
+      "error_type": "AttributeError",
+      "error_message": "'list' object has no attribute 'apend'. Did you mean: 'append'?",
+      "line_number": 2,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "A5": {
+      "error_type": "ValueError",
+      "error_message": "math domain error",
+      "line_number": 2,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "A6": {
+      "error_type": "TypeError",
+      "error_message": "'int' object is not iterable",
+      "line_number": 1,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "B1": {
+      "error_type": "RecursionError",
+      "error_message": "maximum recursion depth exceeded",
+      "line_number": 2,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "B2": {
+      "error_type": "UnboundLocalError",
+      "error_message": "cannot access local variable 'count' where it is not associated with a value",
+      "line_number": 3,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "B3": {
+      "error_type": "json.decoder.JSONDecodeError",
+      "error_message": "Expecting value: line 1 column 1 (char 0)",
+      "line_number": 2,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "B4": {
+      "error_type": "ModuleNotFoundError",
+      "error_message": "No module named 'jsno'",
+      "line_number": 1,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "B5": {
+      "error_type": "ModuleNotFoundError",
+      "error_message": "No module named 'some_missing_package'",
+      "line_number": 1,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "B6": {
+      "error_type": "StopIteration",
+      "error_message": "",
+      "line_number": 2,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    },
+    "C1": {
+      "error_type": null,
+      "error_message": null,
+      "line_number": null,
+      "stdout": "hello\n",
+      "traceback_contains_failing_line": false
+    },
+    "C3": {
+      "error_type": "TimeoutError",
+      "error_message": "Execution timed out (5s limit exceeded)",
+      "line_number": null,
+      "stdout": "",
+      "traceback_contains_failing_line": false
+    },
+    "C4": {
+      "error_type": null,
+      "error_message": null,
+      "line_number": null,
+      "stdout": "hi\n",
+      "traceback_contains_failing_line": false
+    },
+    "C5a": {
+      "error_type": null,
+      "error_message": null,
+      "line_number": null,
+      "stdout": "h\u00e9llo \u2713\n",
+      "traceback_contains_failing_line": false
+    },
+    "C5b": {
+      "error_type": "SyntaxError",
+      "error_message": "'[' was never closed (<string>, line 2)",
+      "line_number": 2,
+      "stdout": "",
+      "traceback_contains_failing_line": true
+    }
+  }
+}

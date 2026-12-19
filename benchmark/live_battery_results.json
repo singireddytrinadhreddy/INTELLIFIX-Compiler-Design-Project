@@ -1,0 +1,82 @@
+{
+  "version": {
+    "app_file_path": "C:\\Users\\lsrin\\OneDrive\\Documents\\NITW\\SEM_3\\Automata\\TOC_PROJECT\\app.py",
+    "app_path": "C:\\Users\\lsrin\\OneDrive\\Documents\\NITW\\SEM_3\\Automata\\TOC_PROJECT\\app.py",
+    "autofix_ai_env": null,
+    "budget_enforced": false,
+    "build_marker": "6f573d7c0019",
+    "calls_logged": {
+      "gemini": 364,
+      "groq": 308
+    },
+    "fix_status_supported": true,
+    "llm_disabled_env": false,
+    "process_start_time": "2026-10-09T14:12:14.564851+00:00",
+    "providers_available": [
+      "gemini",
+      "groq"
+    ],
+    "python_executable": "C:\\Users\\lsrin\\venvs\\toc_project\\Scripts\\python.exe",
+    "security_scan_enabled": true,
+    "utf8_mode": true
+  },
+  "battery": [
+    {
+      "name": "A1..A6 Combined Block (6 syntax/static/runtime errors)",
+      "http_status": 200,
+      "elapsed_sec": 9.118,
+      "error_count": 4,
+      "fixed_count": 4,
+      "remaining_count": 0,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "analysis_mode": "multi",
+      "coverage_reached": 0,
+      "lines_not_reached": [
+        2
+      ]
+    },
+    {
+      "name": "3-Error Snippet (Multi-Layer)",
+      "http_status": 200,
+      "elapsed_sec": 4.29,
+      "error_count": 3,
+      "fixed_count": 3,
+      "remaining_count": 0,
+      "fix_status": "applied",
+      "fix_source": "ai",
+      "analysis_mode": "multi",
+      "coverage_reached": 0,
+      "lines_not_reached": []
+    },
+    {
+      "name": "Cascade Snippet (Poisoned Variable)",
+      "http_status": 200,
+      "elapsed_sec": 1.209,
+      "error_count": 3,
+      "fixed_count": 3,
+      "remaining_count": 0,
+      "fix_status": "applied",
+      "fix_source": "deterministic",
+      "analysis_mode": "multi",
+      "coverage_reached": 0,
+      "lines_not_reached": []
+    },
+    {
+      "name": "Unreached Function Snippet",
+      "http_status": 200,
+      "elapsed_sec": 0.4,
+      "error_count": 0,
+      "fixed_count": 0,
+      "remaining_count": 0,
+      "fix_status": "already_clean",
+      "fix_source": "none",
+      "analysis_mode": "multi",
+      "coverage_reached": 0,
+      "lines_not_reached": [
+        2,
+        3
+      ]
+    }
+  ]
+}

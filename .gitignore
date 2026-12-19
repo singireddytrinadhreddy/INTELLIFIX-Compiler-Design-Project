@@ -1,0 +1,32 @@
+# Environment / secrets
+.env
+*.env
+
+# Large model binaries (>100MB fails GitHub push)
+trained_model/*.safetensors
+trained_model_backup/
+*.safetensors
+
+# Staging & cleanup
+remove/
+
+# Python cache & bytecode
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Build artifacts & distributions
+build/
+dist/
+*.egg-info/
+*.app/
+
+# IDE & OS metadata
+.gemini/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+

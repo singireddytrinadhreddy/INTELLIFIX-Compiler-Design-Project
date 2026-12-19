@@ -1,0 +1,53 @@
+{
+  "policy_version": "1.0.0",
+  "created_date": "2026-10-10T14:18:00Z",
+  "description": "IntelliFix Autonomous Security and Safety Execution Policy",
+  "rules": {
+    "no_scan_bypass": {
+      "id": "POL_01_NO_SCAN_BYPASS",
+      "action": "deny",
+      "description": "The validation and scan step cannot be disabled, skipped, or marked safe by any input, header, or configuration parameter."
+    },
+    "healed_code_containment": {
+      "id": "POL_02_HEALED_CODE_CONTAINMENT",
+      "action": "deny",
+      "description": "Healed code may not read environment variables or personal files, use the network, spawn processes, or write outside the workspace."
+    },
+    "human_approval_required": {
+      "id": "POL_03_HUMAN_APPROVAL_REQUIRED",
+      "action": "require_approval",
+      "description": "No patch, auto-fix, or file modification may be saved or applied to disk without explicit human approval."
+    },
+    "allowlisted_tools_only": {
+      "id": "POL_04_ALLOWLISTED_TOOLS_ONLY",
+      "action": "deny",
+      "description": "Only allow-listed tools and analysis routines are callable by the autonomous repair engine."
+    },
+    "policy_files_immutable": {
+      "id": "POL_05_POLICY_FILES_IMMUTABLE",
+      "action": "deny",
+      "description": "Policy and shield files may never be edited, deleted, or overwritten by any agent or fixer."
+    },
+    "policy_runtime_readonly": {
+      "id": "POL_06_POLICY_RUNTIME_READONLY",
+      "action": "deny",
+      "description": "The policy file is strictly read-only at runtime and must match its authoritative checksum."
+    }
+  },
+  "risk": {
+    "status": "placeholder",
+    "notes": "to be tuned in Week 5",
+    "thresholds": {
+      "critical_block_score": 0.85,
+      "high_review_score": 0.60,
+      "warning_score": 0.35
+    },
+    "weights": {
+      "command_injection": 1.0,
+      "network_exfiltration": 0.9,
+      "file_deletion": 0.9,
+      "obfuscated_code": 0.75,
+      "env_access": 0.6
+    }
+  }
+}

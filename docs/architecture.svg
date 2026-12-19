@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" style="background:#0d1117; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f6feb"/>
+      <stop offset="100%" stop-color="#1158c7"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8957e5"/>
+      <stop offset="100%" stop-color="#6e40c9"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#238636"/>
+      <stop offset="100%" stop-color="#196c2e"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d29922"/>
+      <stop offset="100%" stop-color="#9e6a03"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" fill="#58a6ff" font-size="20" font-weight="700">TOC_PROJECT Explanation &amp; Auto-Fix Architecture</text>
+  <text x="450" y="55" text-anchor="middle" fill="#8b949e" font-size="13">Multi-Tier Explanation Chain &amp; Sandbox-Verified Auto-Repair</text>
+
+  <!-- Section 1: Explanation Chain -->
+  <rect x="40" y="80" width="820" height="240" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="60" y="105" fill="#c9d1d9" font-size="14" font-weight="600">Cascaded Multi-Tier Explanation Pipeline</text>
+
+  <!-- Input Code Node -->
+  <rect x="60" y="130" width="130" height="60" rx="6" fill="#21262d" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="125" y="155" text-anchor="middle" fill="#f0f6fc" font-size="13" font-weight="600">User Code &amp;</text>
+  <text x="125" y="175" text-anchor="middle" fill="#8b949e" font-size="12">Extracted Error</text>
+
+  <!-- Tier 1: Rule Engine -->
+  <rect x="230" y="130" width="130" height="60" rx="6" fill="url(#blueGrad)" stroke="#388bfd" stroke-width="1.5"/>
+  <text x="295" y="155" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">1. Rule Engine</text>
+  <text x="295" y="175" text-anchor="middle" fill="#c9d1d9" font-size="11">10 Core Types</text>
+
+  <!-- Tier 2: AI Primary Gemini -->
+  <rect x="400" y="130" width="130" height="60" rx="6" fill="url(#purpleGrad)" stroke="#a371f7" stroke-width="1.5"/>
+  <text x="465" y="155" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">2a. Gemini API</text>
+  <text x="465" y="175" text-anchor="middle" fill="#c9d1d9" font-size="11">Flash Lite (Primary)</text>
+
+  <!-- Tier 2b: AI Fallback Groq -->
+  <rect x="570" y="130" width="130" height="60" rx="6" fill="url(#purpleGrad)" stroke="#a371f7" stroke-width="1.5"/>
+  <text x="635" y="155" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">2b. Groq API</text>
+  <text x="635" y="175" text-anchor="middle" fill="#c9d1d9" font-size="11">Qwen 27B (Fallback)</text>
+
+  <!-- Tier 3: Offline Guide -->
+  <rect x="400" y="230" width="130" height="60" rx="6" fill="url(#greenGrad)" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="465" y="255" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">3. Offline Guide</text>
+  <text x="465" y="275" text-anchor="middle" fill="#c9d1d9" font-size="11">25 Exception Types</text>
+
+  <!-- Tier 4: Generic Fallback -->
+  <rect x="570" y="230" width="130" height="60" rx="6" fill="url(#orangeGrad)" stroke="#f0883e" stroke-width="1.5"/>
+  <text x="635" y="255" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">4. Generic Rule</text>
+  <text x="635" y="275" text-anchor="middle" fill="#c9d1d9" font-size="11">Safe Universal Base</text>
+
+  <!-- Output Explanation Node -->
+  <rect x="730" y="170" width="110" height="80" rx="6" fill="#21262d" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="785" y="200" text-anchor="middle" fill="#f0f6fc" font-size="12" font-weight="600">Validated</text>
+  <text x="785" y="220" text-anchor="middle" fill="#f0f6fc" font-size="12" font-weight="600">Explanation</text>
+  <text x="785" y="238" text-anchor="middle" fill="#58a6ff" font-size="10">Mistake/Reason/Fix</text>
+
+  <!-- Explanation Arrows -->
+  <line x1="190" y1="160" x2="225" y2="160" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="360" y1="160" x2="395" y2="160" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="530" y1="160" x2="565" y2="160" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="465" y1="190" x2="465" y2="225" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="530" y1="260" x2="565" y2="260" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="700" y1="160" x2="725" y2="190" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="700" y1="260" x2="725" y2="230" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Section 2: Auto-Fix Pipeline -->
+  <rect x="40" y="340" width="820" height="150" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="60" y="365" fill="#c9d1d9" font-size="14" font-weight="600">Deterministic &amp; AI-Assisted Auto-Correction Engine</text>
+
+  <rect x="60" y="390" width="160" height="65" rx="6" fill="#21262d" stroke="#388bfd" stroke-width="1.5"/>
+  <text x="140" y="418" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600">Deterministic Fixer</text>
+  <text x="140" y="438" text-anchor="middle" fill="#8b949e" font-size="11">AST / Colon / Typo Match</text>
+
+  <rect x="270" y="390" width="160" height="65" rx="6" fill="url(#purpleGrad)" stroke="#a371f7" stroke-width="1.5"/>
+  <text x="350" y="418" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600">AI Code Repair Tier</text>
+  <text x="350" y="438" text-anchor="middle" fill="#c9d1d9" font-size="11">Structured Patch Prompt</text>
+
+  <rect x="480" y="390" width="160" height="65" rx="6" fill="#21262d" stroke="#d29922" stroke-width="1.5"/>
+  <text x="560" y="418" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600">Isolated Sandbox</text>
+  <text x="560" y="438" text-anchor="middle" fill="#8b949e" font-size="11">Clean Exit 0 Check</text>
+
+  <rect x="690" y="390" width="150" height="65" rx="6" fill="url(#greenGrad)" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="765" y="418" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600">Verified Fixed Code</text>
+  <text x="765" y="438" text-anchor="middle" fill="#c9d1d9" font-size="11">AST &amp; Output Verified</text>
+
+  <line x1="220" y1="422" x2="265" y2="422" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="430" y1="422" x2="475" y2="422" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="640" y1="422" x2="685" y2="422" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

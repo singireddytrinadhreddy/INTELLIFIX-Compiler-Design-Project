@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOC Compiler Suite // RAPL Telemetry &amp; Performance Profiler</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Segoe+UI:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg: #121519;
+            --panel: #181b20;
+            --border: #282d37;
+            --accent: #3b82f6;
+            --text: #e2e8f0;
+            --text-muted: #7e8798;
+            --card-title: #f1f5f9;
+            --grid-color: #202530;
+            --font-code: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+            --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --radius-sm: 2px;
+            --radius-md: 3px;
+        }
+        body.light-mode {
+            --bg: #e9edf2;
+            --panel: #ffffff;
+            --border: #cbd5e1;
+            --accent: #2563eb;
+            --text: #0f172a;
+            --text-muted: #64748b;
+            --card-title: #1e293b;
+            --grid-color: #f1f5f9;
+        }
+        body { 
+            font-family: var(--font-ui); 
+            background: var(--bg); 
+            color: var(--text); 
+            padding: 24px 30px; 
+            margin: 0; 
+            transition: background 0.15s ease, color 0.15s ease; 
+        }
+        .header { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            margin-bottom: 24px; 
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+        .header-left { display: flex; flex-direction: column; gap: 4px; }
+        .header h1 { 
+            font-size: 1.3rem; 
+            font-weight: 700; 
+            margin: 0; 
+            font-family: var(--font-code);
+            color: #ffffff;
+            letter-spacing: 0.02em;
+        }
+        .header-subtitle {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            font-family: var(--font-code);
+        }
+        .header-actions { display: flex; align-items: center; gap: 10px; }
+        .back-link { 
+            color: var(--accent); 
+            text-decoration: none; 
+            font-weight: 600; 
+            font-size: 0.78rem;
+            font-family: var(--font-code);
+            display: flex; 
+            align-items: center; 
+            gap: 6px; 
+            padding: 4px 10px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            background: var(--panel);
+            transition: all 0.12s ease;
+        }
+        .back-link:hover {
+            border-color: var(--accent);
+            background: rgba(59, 130, 246, 0.1);
+        }
+        
+        .chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; }
+        .chart-card { 
+            background: var(--panel); 
+            border: 1px solid var(--border); 
+            border-radius: var(--radius-md); 
+            padding: 16px; 
+            transition: border-color 0.12s ease; 
+        }
+        .chart-card:hover {
+            border-color: var(--accent);
+        }
+        .chart-card h3 { 
+            font-size: 0.82rem; 
+            margin-top: 0; 
+            margin-bottom: 14px; 
+            color: var(--card-title); 
+            font-weight: 700; 
+            font-family: var(--font-code);
+            border-bottom: 1px solid var(--border); 
+            padding-bottom: 8px; 
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+        .chart-container { position: relative; height: 260px; width: 100%; }
+        
+        .btn { 
+            padding: 6px 14px; 
+            border-radius: var(--radius-sm); 
+            border: 1px solid var(--accent); 
+            font-weight: 600; 
+            font-size: 0.76rem;
+            font-family: var(--font-code);
+            cursor: pointer; 
+            background: var(--accent); 
+            color: white; 
+            transition: opacity 0.15s; 
+        }
+        .btn:hover { opacity: 0.9; }
+        .theme-toggle-btn { 
+            background: var(--panel); 
+            border: 1px solid var(--border); 
+            border-radius: var(--radius-sm); 
+            padding: 6px 12px; 
+            cursor: pointer; 
+            color: var(--text); 
+            font-size: 0.76rem; 
+            font-family: var(--font-code);
+            display: flex; 
+            align-items: center; 
+            gap: 6px; 
+            font-weight: 500; 
+        }
+        .theme-toggle-btn:hover { border-color: var(--accent); }
+    </style>
+</head>
+<body class="light-mode">
+
+    <div class="header">
+        <div class="header-left">
+            <div style="display:flex; align-items:center; gap:10px; margin-bottom:4px;">
+                <a href="/" class="back-link">
+                    <span>← Return to Compiler Workbench</span>
+                </a>
+            </div>
+            <h1>RAPL Hardware Profiler &amp; Carbon Telemetry Dashboard</h1>
+            <div class="header-subtitle">Deterministic Compiler Benchmarking // Core Cycle Latency, Joules, and Subprocess Isolation</div>
+        </div>
+        <div class="header-actions">
+            <button id="btn-theme-toggle" class="theme-toggle-btn" title="Toggle Dark / Light Mode">
+                <span id="theme-icon">☀️</span> <span id="theme-label">Light</span>
+            </button>
+            <button class="btn" onclick="fetchAnalytics()">Refresh Telemetry</button>
+        </div>
+    </div>
+
+    <div class="chart-grid">
+        <div class="chart-card">
+            <h3>Pipeline Response Time (ms)</h3>
+            <div class="chart-container"><canvas id="chart-response"></canvas></div>
+        </div>
+        <div class="chart-card">
+            <h3>Carbon Emissions (µg CO2 eq)</h3>
+            <div class="chart-container"><canvas id="chart-emissions"></canvas></div>
+        </div>
+        <div class="chart-card">
+            <h3>RAPL Package Energy (mJ)</h3>
+            <div class="chart-container"><canvas id="chart-energy"></canvas></div>
+        </div>
+        <div class="chart-card">
+            <h3>Pinpoint Agent Overhead (ms)</h3>
+            <div class="chart-container"><canvas id="chart-overhead"></canvas></div>
+        </div>
+        <div class="chart-card">
+            <h3>Virtualization Efficiency (%)</h3>
+            <div class="chart-container"><canvas id="chart-virt"></canvas></div>
+        </div>
+        <div class="chart-card">
+            <h3>NLP Model Performance Score</h3>
+            <div class="chart-container"><canvas id="chart-performance"></canvas></div>
+        </div>
+        <div class="chart-card">
+            <h3>Static Security Risks Detected</h3>
+            <div class="chart-container"><canvas id="chart-security"></canvas></div>
+        </div>
+        <div class="chart-card">
+            <h3>Security Vulnerabilities Resolved (%)</h3>
+            <div class="chart-container"><canvas id="chart-healing"></canvas></div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = '/api';
+        let charts = {};
+
+        // Theme Toggle Logic
+        const btnThemeToggle = document.getElementById('btn-theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const themeLabel = document.getElementById('theme-label');
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                document.body.classList.add('dark-mode');
+                document.body.classList.remove('light-mode');
+                if (themeIcon) themeIcon.textContent = '☀️';
+                if (themeLabel) themeLabel.textContent = 'Light';
+                localStorage.setItem('toc_theme', 'dark');
+            } else {
+                document.body.classList.remove('dark-mode');
+                document.body.classList.add('light-mode');
+                if (themeIcon) themeIcon.textContent = '🌙';
+                if (themeLabel) themeLabel.textContent = 'Dark';
+                localStorage.setItem('toc_theme', 'light');
+            }
+        }
+
+        const savedTheme = localStorage.getItem('toc_theme');
+        if (savedTheme === 'dark') {
+            applyTheme(true);
+        } else {
+            applyTheme(false);
+        }
+
+        if (btnThemeToggle) {
+            btnThemeToggle.onclick = () => {
+                const isDark = document.body.classList.contains('dark-mode');
+                applyTheme(!isDark);
+                fetchAnalytics();
+            };
+        }
+
+        async function fetchAnalytics() {
+            try {
+                const res = await fetch(`${API_BASE}/analytics`);
+                const data = await res.json();
+                renderCharts(data);
+            } catch(e) {
+                console.error("Failed to load analytics:", e);
+                alert("Error loading analytics data. Please check the server.");
+            }
+        }
+
+        function renderCharts(data) {
+            if (typeof Chart === 'undefined') {
+                console.error("Chart.js not loaded!");
+                return;
+            }
+
+            const isDark = document.body.classList.contains('dark-mode');
+            const gridColor = isDark ? '#202530' : '#E2E8F0';
+            const tickColor = isDark ? '#7E8798' : '#64748B';
+
+            const commonOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { 
+                    legend: { display: false },
+                    tooltip: {
+                        backgroundColor: isDark ? '#0A0C0F' : '#1E293B',
+                        titleColor: '#F8FAFC',
+                        bodyColor: '#F8FAFC',
+                        padding: 10,
+                        borderRadius: 3,
+                        borderColor: '#3B82F6',
+                        borderWidth: 1
+                    }
+                },
+                scales: {
+                    y: { 
+                        beginAtZero: true, 
+                        grid: { color: gridColor },
+                        ticks: { color: tickColor, font: { family: "'JetBrains Mono', monospace", size: 10 } }
+                    },
+                    x: { 
+                        grid: { display: false },
+                        ticks: { color: tickColor, font: { family: "'JetBrains Mono', monospace", size: 10 } }
+                    }
+                }
+            };
+
+            const chartConfig = [
+                { id: 'chart-response', key: 'responseTime', label: 'Time (ms)', color: '#3B82F6' },
+                { id: 'chart-emissions', key: 'emissions', label: 'Emissions (µg)', color: '#10B981' },
+                { id: 'chart-energy', key: 'raplEnergy', label: 'Energy (mJ)', color: '#F59E0B' },
+                { id: 'chart-overhead', key: 'pinpointOvhd', label: 'Overhead (ms)', color: '#8B5CF6' },
+                { id: 'chart-virt', key: 'energyVirt', label: 'Virtualization (%)', color: '#EC4899' },
+                { id: 'chart-performance', key: 'modelPerformance', label: 'NLP Score', color: '#6366F1' },
+                { id: 'chart-security', key: 'securityRisks', label: 'Security Risks', color: '#EF4444' },
+                { id: 'chart-healing', key: 'securityHealing', label: 'Resolved (%)', color: '#34D399' }
+            ];
+
+            chartConfig.forEach(cfg => {
+                const canvas = document.getElementById(cfg.id);
+                if (!canvas) return;
+                
+                const ctx = canvas.getContext('2d');
+                if (charts[cfg.id]) charts[cfg.id].destroy();
+                
+                charts[cfg.id] = new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: data.labels,
+                        datasets: [{
+                            label: cfg.label,
+                            data: data[cfg.key],
+                            backgroundColor: cfg.color + '33',
+                            borderColor: cfg.color,
+                            borderWidth: 1.5,
+                            borderRadius: 2,
+                            hoverBackgroundColor: cfg.color
+                        }]
+                    },
+                    options: commonOptions
+                });
+            });
+        }
+
+        window.onload = fetchAnalytics;
+    </script>
+</body>
+</html>

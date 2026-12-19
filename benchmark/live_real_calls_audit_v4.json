@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-10-08T04:15:18Z",
+  "call_1": {
+    "input": "import math\nprint(math.sqrt(-1))\nfor x in 100:\n    print(x)",
+    "status": 200,
+    "duration": 3.07,
+    "fix_source": "mixed",
+    "fix_status": "applied",
+    "fix_providers": [
+      "gemini"
+    ],
+    "fixed_code": "import math\nprint(math.sqrt(1))\nfor x in range(100):\n    print(x)",
+    "fix_steps": [
+      {
+        "error_type": "ValueError",
+        "fixer": "ai_fixer",
+        "line": 2,
+        "provider": "gemini",
+        "round": 1,
+        "source": "ai",
+        "status": "applied"
+      },
+      {
+        "error_type": "TypeError",
+        "fixer": "typeerror_range_fixer",
+        "line": 3,
+        "provider": null,
+        "round": 2,
+        "source": "deterministic",
+        "status": "applied"
+      }
+    ]
+  },
+  "call_2": {
+    "input": "# Computing user statistics\nd = {'a': 1}\nprint(d['b'])",
+    "status": 200,
+    "duration": 1.06,
+    "fix_source": "deterministic",
+    "fix_status": "applied",
+    "fix_providers": [],
+    "fixed_code": "# Computing user statistics\nd = {'a': 1}\nprint(d.get('b'))",
+    "fix_steps": [
+      {
+        "error_type": "KeyError",
+        "fixer": "keyerror_guard",
+        "line": 3,
+        "provider": null,
+        "round": 1,
+        "source": "deterministic",
+        "status": "applied"
+      }
+    ]
+  }
+}

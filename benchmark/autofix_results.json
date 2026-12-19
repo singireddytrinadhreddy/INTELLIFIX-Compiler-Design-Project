@@ -1,0 +1,23 @@
+{
+  "before": {
+    "total": 580,
+    "verified": 0,
+    "rate": 0.0,
+    "ci_lower": 0.0,
+    "ci_upper": 0.0066
+  },
+  "after_deterministic": {
+    "total": 580,
+    "verified": 19,
+    "rate": 0.0328,
+    "ci_lower": 0.0211,
+    "ci_upper": 0.0506
+  },
+  "after_ai": {
+    "total": 77,
+    "verified": 44,
+    "rate": 0.5714,
+    "ci_lower": 0.4601,
+    "ci_upper": 0.676
+  }
+}

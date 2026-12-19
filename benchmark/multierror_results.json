@@ -1,0 +1,181 @@
+{
+  "overall": {
+    "N": 200,
+    "total_ground_truth_errors": 590,
+    "recall": {
+      "rate": 0.2033898305084746,
+      "ci_lower": 0.17287691945784178,
+      "ci_upper": 0.23774032258111272
+    },
+    "precision": 0.17211507936507936,
+    "exact_count_match": {
+      "rate": 0.155,
+      "ci_lower": 0.11139568514638545,
+      "ci_upper": 0.211608058937256
+    },
+    "per_error_fix_rate": {
+      "rate": 0.07288135593220339,
+      "ci_lower": 0.05455538751652221,
+      "ci_upper": 0.09673344101957228
+    },
+    "runs_clean_rate": {
+      "rate": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.018846005918320894
+    },
+    "median_latency_ms": 171.5914998203516
+  },
+  "by_k": {
+    "2": {
+      "N": 70,
+      "total_ground_truth_errors": 140,
+      "recall": {
+        "rate": 0.2642857142857143,
+        "ci_lower": 0.19824469577421083,
+        "ci_upper": 0.3429172490317424
+      },
+      "precision": 0.19404761904761902,
+      "exact_count_match": {
+        "rate": 0.24285714285714285,
+        "ci_lower": 0.1575173261192311,
+        "ci_upper": 0.3549526095268004
+      },
+      "per_error_fix_rate": {
+        "rate": 0.12142857142857143,
+        "ci_lower": 0.07721197100643956,
+        "ci_upper": 0.18586630398493986
+      },
+      "runs_clean_rate": {
+        "rate": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.05202487486728348
+      },
+      "median_latency_ms": 171.5914998203516
+    },
+    "3": {
+      "N": 70,
+      "total_ground_truth_errors": 210,
+      "recall": {
+        "rate": 0.21428571428571427,
+        "ci_lower": 0.16418250020720604,
+        "ci_upper": 0.2746544707095847
+      },
+      "precision": 0.1763265306122449,
+      "exact_count_match": {
+        "rate": 0.11428571428571428,
+        "ci_lower": 0.05906058386702606,
+        "ci_upper": 0.20964431960202118
+      },
+      "per_error_fix_rate": {
+        "rate": 0.0761904761904762,
+        "ci_lower": 0.04743897751394584,
+        "ci_upper": 0.12016919601262711
+      },
+      "runs_clean_rate": {
+        "rate": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.05202487486728348
+      },
+      "median_latency_ms": 172.709200065583
+    },
+    "4": {
+      "N": 60,
+      "total_ground_truth_errors": 240,
+      "recall": {
+        "rate": 0.15833333333333333,
+        "ci_lower": 0.1175806760699225,
+        "ci_upper": 0.20985155862670019
+      },
+      "precision": 0.1416137566137566,
+      "exact_count_match": {
+        "rate": 0.1,
+        "ci_lower": 0.04664219945723587,
+        "ci_upper": 0.20149694492511044
+      },
+      "per_error_fix_rate": {
+        "rate": 0.041666666666666664,
+        "ci_lower": 0.022787175722256768,
+        "ci_upper": 0.0749877732610176
+      },
+      "runs_clean_rate": {
+        "rate": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.06017393047793289
+      },
+      "median_latency_ms": 171.62749986164272
+    }
+  },
+  "by_split": {
+    "train": {
+      "N": 191,
+      "total_ground_truth_errors": 568,
+      "recall": {
+        "rate": 0.20774647887323944,
+        "ci_lower": 0.17639995959088828,
+        "ci_upper": 0.24301968389080314
+      },
+      "precision": 0.17848001329676724,
+      "exact_count_match": {
+        "rate": 0.14136125654450263,
+        "ci_lower": 0.09900405189480146,
+        "ci_upper": 0.19786068335680804
+      },
+      "per_error_fix_rate": {
+        "rate": 0.07394366197183098,
+        "ci_lower": 0.05516771820646076,
+        "ci_upper": 0.09844405120660743
+      },
+      "runs_clean_rate": {
+        "rate": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.019716528708448297
+      },
+      "median_latency_ms": 171.78489989601076
+    },
+    "val": {
+      "N": 51,
+      "total_ground_truth_errors": 156,
+      "recall": {
+        "rate": 0.14102564102564102,
+        "ci_lower": 0.09501044890064092,
+        "ci_upper": 0.20429586434947666
+      },
+      "precision": 0.1105353252412076,
+      "exact_count_match": {
+        "rate": 0.21568627450980393,
+        "ci_lower": 0.12493811244188556,
+        "ci_upper": 0.3462662287881296
+      },
+      "per_error_fix_rate": {
+        "rate": 0.08974358974358974,
+        "ci_lower": 0.05421051562673034,
+        "ci_upper": 0.14499669951626118
+      },
+      "runs_clean_rate": {
+        "rate": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.07004901388726806
+      },
+      "median_latency_ms": 171.62749986164272
+    }
+  },
+  "old_mode_comparison": {
+    "max_errors_listed_per_program": 1,
+    "average_errors_listed": 1.0,
+    "multi_error_recall_across_200": 0.3389830508474576,
+    "median_latency_ms": 163.20600011385977
+  },
+  "cascade_evaluation": {
+    "total_programs": 20,
+    "root_detected_rate": 1.0,
+    "cascades_tagged_rate": 0.0
+  },
+  "unreached_evaluation": {
+    "total_programs": 20,
+    "coverage_warning_accuracy": 1.0
+  },
+  "raw_results_summary": {
+    "total_programs": 200,
+    "elapsed_seconds": 151.68562960624695
+  }
+}

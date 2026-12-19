@@ -1,0 +1,7 @@
+# Optional Deep Learning, Online LLM Providers & Energy Measurement
+torch==2.14.0
+transformers==5.17.0
+numpy==2.5.3
+google-genai==2.27.0
+groq==1.7.0
+codecarbon==3.3.1

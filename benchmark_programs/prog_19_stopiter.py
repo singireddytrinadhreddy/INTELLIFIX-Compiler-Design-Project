@@ -1,0 +1,5 @@
+# Program 19: StopIteration (next() on exhausted iterator)
+# Expected: Fixable by next(iter, default)
+it = iter([])
+res = next(it)
+print('Result:', res)

@@ -1,0 +1,349 @@
+{
+  "timestamp": "2026-10-08T04:10:49Z",
+  "total_evaluated": 20,
+  "success_count": 12,
+  "success_rate": 60.0,
+  "quota_halted": false,
+  "cases": [
+    {
+      "id": "data_0064",
+      "error_type": "AssertionError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "AssertionError",
+          "line": 2,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 6.4,
+      "patched_code": "status = 'error'\nassert status in ['ready', 'running', 'error'], 'invalid status'"
+    },
+    {
+      "id": "data_0054",
+      "error_type": "AssertionError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "AssertionError",
+          "line": 2,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 2.31,
+      "patched_code": "data = [1]\nassert data != [], 'data list required'"
+    },
+    {
+      "id": "data_0226",
+      "error_type": "EOFError",
+      "split": "test_unseen",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "EOFError",
+          "line": 3,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 3.44,
+      "patched_code": "import marshal, io\nstream = io.BytesIO(b'N')\nval = marshal.load(stream)"
+    },
+    {
+      "id": "data_0240",
+      "error_type": "EOFError",
+      "split": "test_unseen",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "EOFError",
+          "line": 3,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 4.14,
+      "patched_code": "import pickle, io\nstream = io.BytesIO(b'')\nres = pickle.load(io.BytesIO(b'\\x80\\x04N.'))"
+    },
+    {
+      "id": "data_0294",
+      "error_type": "FileExistsError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "FileExistsError",
+          "line": 2,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 3.74,
+      "patched_code": "with open('created.log', 'w') as f: f.write('init')\nopen('created.log', 'a')"
+    },
+    {
+      "id": "data_0305",
+      "error_type": "FileExistsError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "FileExistsError",
+          "line": 2,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 3.93,
+      "patched_code": "with open('payload.bin', 'wb') as f: f.write(b'123')\nopen('payload.bin', 'wb')"
+    },
+    {
+      "id": "data_0199",
+      "error_type": "ImportError",
+      "split": "train",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 1 (ImportError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 0.59,
+      "patched_code": null
+    },
+    {
+      "id": "data_0193",
+      "error_type": "ImportError",
+      "split": "train",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 1 (ImportError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 0.57,
+      "patched_code": null
+    },
+    {
+      "id": "data_0409",
+      "error_type": "LookupError",
+      "split": "test_unseen",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "LookupError",
+          "line": 2,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 2.27,
+      "patched_code": "import codecs\ncodec = codecs.lookup('utf-8')"
+    },
+    {
+      "id": "data_0427",
+      "error_type": "LookupError",
+      "split": "test_unseen",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "LookupError",
+          "line": 2,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 3.72,
+      "patched_code": "text = 'sample data'\nout = text.encode('utf-8')"
+    },
+    {
+      "id": "data_0190",
+      "error_type": "ModuleNotFoundError",
+      "split": "test_seen",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 1 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 0.56,
+      "patched_code": null
+    },
+    {
+      "id": "data_0186",
+      "error_type": "ModuleNotFoundError",
+      "split": "train",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 1 (ModuleNotFoundError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 0.54,
+      "patched_code": null
+    },
+    {
+      "id": "data_0529",
+      "error_type": "NameError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "NameError",
+          "line": 4,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 2.25,
+      "patched_code": "condition = False\nif condition:\n    result_code = 200\nprint(result_code if condition else None)"
+    },
+    {
+      "id": "data_0524",
+      "error_type": "NameError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "NameError",
+          "line": 1,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 4.02,
+      "patched_code": "factor = 5\nres = factor * 2\nfactor = 5"
+    },
+    {
+      "id": "data_0335",
+      "error_type": "NotADirectoryError",
+      "split": "test_seen",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 3 (NotADirectoryError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 0.54,
+      "patched_code": null
+    },
+    {
+      "id": "data_0328",
+      "error_type": "NotADirectoryError",
+      "split": "train",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 3 (NotADirectoryError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 0.56,
+      "patched_code": null
+    },
+    {
+      "id": "data_0078",
+      "error_type": "NotImplementedError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "NotImplementedError",
+          "line": 3,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 2.5,
+      "patched_code": "class Encoder:\n    def encode_data(self, d):\n        return d.decode('utf-8')\nEncoder().encode_data(b'abc')"
+    },
+    {
+      "id": "data_0079",
+      "error_type": "NotImplementedError",
+      "split": "train",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 3 (NotImplementedError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 3.32,
+      "patched_code": null
+    },
+    {
+      "id": "data_0044",
+      "error_type": "OverflowError",
+      "split": "val",
+      "success": false,
+      "fix_source": "none",
+      "fix_status": "stopped at line 3 (OverflowError): no automatic fix; any errors after this line cannot be detected until it is fixed",
+      "fix_steps": [],
+      "duration": 4.18,
+      "patched_code": null
+    },
+    {
+      "id": "data_0032",
+      "error_type": "OverflowError",
+      "split": "train",
+      "success": true,
+      "fix_source": "ai",
+      "fix_status": "applied",
+      "fix_steps": [
+        {
+          "round": 1,
+          "error_type": "OverflowError",
+          "line": 2,
+          "fixer": "ai_fixer",
+          "source": "ai",
+          "provider": "gemini",
+          "status": "applied"
+        }
+      ],
+      "duration": 3.66,
+      "patched_code": "num = 65536\nraw = num.to_bytes(3, 'little')"
+    }
+  ]
+}

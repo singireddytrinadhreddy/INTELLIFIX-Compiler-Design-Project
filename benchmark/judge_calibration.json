@@ -1,0 +1,16 @@
+{
+  "pos_mean": 2.0,
+  "neg_mean": 0.0,
+  "hard_neg_mean": 0.0,
+  "vague_mean": 0.0,
+  "pos_pass_rate": 1.0,
+  "passed": true,
+  "status": "passed",
+  "online_mean": 1.706,
+  "ci_lower": 1.588,
+  "ci_upper": 1.824,
+  "total_judged": 68,
+  "score_2_cnt": 49,
+  "score_1_cnt": 18,
+  "score_0_cnt": 1
+}
